@@ -14,6 +14,20 @@ function createServer(env){
 export default {
  async fetch(request,env,ctx){
  const url=new URL(request.url);
+ if(url.pathname==='/api/ops-health'&&request.method==='GET'){
+ const checks={runtime:'healthy',archiveConnection:'unknown',searchTool:'unknown',retrievalTool:'unknown'};
+ try{
+ const entries=await catalog(env);if(!entries.length)throw Error('Empty catalog');
+ checks.archiveConnection='healthy';
+ const matches=rank(entries,'Titanic',5);const target=matches.find(e=>e.path==='/ships/rms-titanic');
+ if(!target){checks.searchTool='degraded';throw Error('Missing reference guide');}
+ checks.searchTool='healthy';
+ const page=extract(await archiveHTML(env,target.path),target.path);
+ checks.retrievalTool=page.total_characters>0?'healthy':'degraded';
+ }catch{for(const k of Object.keys(checks))if(checks[k]==='unknown'){checks[k]='degraded';break;}}
+ const checkedAt=new Date().toISOString(),healthy=Object.values(checks).every(v=>v==='healthy');
+ return Response.json({schemaVersion:1,service:'ocean-liner-gpt',status:healthy?'healthy':'degraded',checkedAt,lastSuccessAt:healthy?checkedAt:null,maxAgeMinutes:15,checks},{headers:{'cache-control':'no-store','x-robots-tag':'noindex, nofollow, noarchive'}});
+ }
  if(url.pathname==='/.well-known/openai-apps-challenge'&&request.method==='GET')return new Response('OwEJ4meDkxRMjGDr1kLgEiMsrEzbv05ZZ7cC-3j9Ldo',{headers:{'content-type':'text/plain; charset=utf-8'}});
  if(url.pathname==='/health'&&request.method==='GET'&&url.searchParams.get('check')==='protocol'){
  const handler=createMcpHandler(()=>createServer(env),{route:'/mcp',allowedHostnames:['ocean-liner-archive-mcp.75tqx86g8q.workers.dev']});
