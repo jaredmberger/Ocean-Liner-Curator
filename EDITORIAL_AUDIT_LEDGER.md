@@ -20,6 +20,14 @@ Disposition terms:
 
 ## Recent claim-level reviews
 
+### RMS Titanic — dossier run 46185529841 (2026-11-29; editorial PR pending)
+
+- **Accepted / clarified:** British Wreck Commissioner's Report, Senate Document 933, p. 11, records 46,328 GRT, 21,831 NRT, official number 131428, Liverpool, registered length 852.5 ft and breadth 92.5 ft. Preserve overall length separately; Wilding's rounded gross figure is 46,329. https://www.govinfo.gov/content/pkg/SERIALSET-06179_00_00-019-0933-0000/pdf/SERIALSET-06179_00_00-019-0933-0000.pdf
+- **Accepted with revision:** Wilding's May 1915 deposition describes trials on April 2–3, 1912; the inquiry appendix transcription confirms passenger certificate No. 1415 dated April 4. Certificate evidence was taken subject to objection. Formal delivery date held; original certificate scan not inspected. https://www.titanicinquiry.org/lol/depositions/wilding01.php ; https://www.titanicinquiry.org/BOTInq/BOTApp/BOTApp08.php
+- **Corrected:** Distinguish the July 23 wireless amendment (37 Stat. 199–200), including continuous operator duty with exceptions and phased commencement, from the August 13 Radio Act (37 Stat. 302). https://www.govinfo.gov/content/pkg/STATUTE-37/pdf/STATUTE-37-Pg199.pdf ; https://www.govinfo.gov/content/pkg/STATUTE-37/pdf/STATUTE-37-Pg302.pdf
+- **Scope:** Selected claims only; original dossier remains `model_extraction_only`. No whole-guide certification. Editorial approval granted; publication pending merge.
+
+
 ### Albert Ballin / Hansa — dossier run 41531359351 (2026-11-03)
 
 - **Accepted with museum-catalog attribution:** German Maritime Museum LostLift record identifies last completed westbound voyage Bremen 27 July–New York 4 August 1939, followed by Hamburg departure 23 August and recalled return via Bremen to Hamburg on 26 August. Museum references Hamburg State Archive cargo papers, including StAHH 621-1/95_3715; original archive files not independently examined. https://www.lostlift.dsm.museum/de/detail/person/441d3915-4ced-46cf-b24b-6b304f113945
