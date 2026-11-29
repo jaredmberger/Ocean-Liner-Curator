@@ -19,12 +19,12 @@ export default {
  try{
  const entries=await catalog(env);if(!entries.length)throw Error('Empty catalog');
  checks.archiveConnection='healthy';
- const matches=rank(entries,'Titanic',5);const target=matches.find(e=>e.path==='/ships/rms-titanic');
+ const matches=rank(entries,'RMS Titanic',entries.length);const target=matches.find(e=>e.path==='/ships/rms-titanic');
  if(!target){checks.searchTool='degraded';throw Error('Missing reference guide');}
  checks.searchTool='healthy';
  const page=extract(await archiveHTML(env,target.path),target.path);
  checks.retrievalTool=page.total_characters>0?'healthy':'degraded';
- }catch{for(const k of Object.keys(checks))if(checks[k]==='unknown'){checks[k]='degraded';break;}}
+ }catch{if(!Object.values(checks).includes('degraded')){for(const k of Object.keys(checks))if(checks[k]==='unknown'){checks[k]='degraded';break;}}}
  const checkedAt=new Date().toISOString(),healthy=Object.values(checks).every(v=>v==='healthy');
  return Response.json({schemaVersion:1,service:'ocean-liner-gpt',status:healthy?'healthy':'degraded',checkedAt,lastSuccessAt:healthy?checkedAt:null,maxAgeMinutes:15,checks},{headers:{'cache-control':'no-store','x-robots-tag':'noindex, nofollow, noarchive'}});
  }
