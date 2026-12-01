@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T11:43:54.586Z",
+  "generatedAt": "2026-12-01T03:56:22.078Z",
   "methodology": {
     "purpose": "Measure structural discoverability of indexable Ocean Liner Curator pages beyond ship-guide-only linkage intelligence.",
     "priorityCategories": [
@@ -27,11 +27,11 @@
   },
   "categories": {
     "article-reference": {
-      "pages": 201,
-      "searchEligible": 200,
-      "sitemapListed": 97,
-      "editorialInbound": 1631,
-      "averageEditorialInbound": 8.11
+      "pages": 202,
+      "searchEligible": 201,
+      "sitemapListed": 98,
+      "editorialInbound": 1634,
+      "averageEditorialInbound": 8.09
     },
     "bridge-page": {
       "pages": 11,
@@ -69,10 +69,10 @@
       "averageEditorialInbound": 32.25
     },
     "ship-guide": {
-      "pages": 373,
-      "searchEligible": 373,
-      "sitemapListed": 371,
-      "editorialInbound": 900,
+      "pages": 372,
+      "searchEligible": 372,
+      "sitemapListed": 370,
+      "editorialInbound": 897,
       "averageEditorialInbound": 2.41
     }
   },
@@ -6848,11 +6848,11 @@
       "editorialInbound": 454,
       "baselineInbound": 2,
       "byCategory": {
-        "article-reference": 44,
+        "article-reference": 45,
         "comparative-history": 7,
         "collection": 36,
         "evidence-methodology": 1,
-        "ship-guide": 366
+        "ship-guide": 365
       },
       "sources": [
         {
@@ -8106,7 +8106,7 @@
         {
           "sourcePath": "ships/ss-bismarck-1914.html",
           "sourceRoute": "/ships/ss-bismarck-1914",
-          "sourceCategory": "ship-guide",
+          "sourceCategory": "article-reference",
           "sourceBaseline": false
         },
         {
@@ -9637,6 +9637,42 @@
           "sourcePath": "timelines-history.html",
           "sourceRoute": "/timelines-history",
           "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        }
+      ]
+    },
+    {
+      "path": "ships/ss-bismarck-1914.html",
+      "route": "/ships/ss-bismarck-1914",
+      "title": "SS Bismarck (1914)",
+      "category": "article-reference",
+      "searchEligible": true,
+      "sitemapListed": true,
+      "canonicalDiffersFromPhysical": false,
+      "inboundTotal": 4,
+      "editorialInbound": 3,
+      "baselineInbound": 1,
+      "byCategory": {
+        "article-reference": 2,
+        "ship-guide": 1
+      },
+      "sources": [
+        {
+          "sourcePath": "history-of-major-shipping-lines.html",
+          "sourceRoute": "/history-of-major-shipping-lines",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "ships/ocean-liner-evolution-map.html",
+          "sourceRoute": "/ships/ocean-liner-evolution-map",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "ships/timeline-1900-1960.html",
+          "sourceRoute": "/ships/timeline-1900-1960",
+          "sourceCategory": "ship-guide",
           "sourceBaseline": false
         }
       ]
@@ -26896,42 +26932,6 @@
           "sourcePath": "history-of-major-shipping-lines.html",
           "sourceRoute": "/history-of-major-shipping-lines",
           "sourceCategory": "article-reference",
-          "sourceBaseline": false
-        }
-      ]
-    },
-    {
-      "path": "ships/ss-bismarck-1914.html",
-      "route": "/ships/ss-bismarck-1914",
-      "title": "SS Bismarck (1914)",
-      "category": "ship-guide",
-      "searchEligible": true,
-      "sitemapListed": true,
-      "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 4,
-      "editorialInbound": 3,
-      "baselineInbound": 1,
-      "byCategory": {
-        "article-reference": 2,
-        "ship-guide": 1
-      },
-      "sources": [
-        {
-          "sourcePath": "history-of-major-shipping-lines.html",
-          "sourceRoute": "/history-of-major-shipping-lines",
-          "sourceCategory": "article-reference",
-          "sourceBaseline": false
-        },
-        {
-          "sourcePath": "ships/ocean-liner-evolution-map.html",
-          "sourceRoute": "/ships/ocean-liner-evolution-map",
-          "sourceCategory": "article-reference",
-          "sourceBaseline": false
-        },
-        {
-          "sourcePath": "ships/timeline-1900-1960.html",
-          "sourceRoute": "/ships/timeline-1900-1960",
-          "sourceCategory": "ship-guide",
           "sourceBaseline": false
         }
       ]
