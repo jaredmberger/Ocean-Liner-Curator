@@ -20,6 +20,14 @@ Disposition terms:
 
 ## Recent claim-level reviews
 
+### SS Bismarck (1914) — dossier run 46561755455 (2026-11-30; editorial PR pending)
+
+- **Accepted / corrected:** [Hansard, 28 October 1920](https://hansard.parliament.uk/Commons/1920-10-28/debates/c6b7b413-7fef-48fc-9b13-59fe0629ad9d/Ex-GermanVessels(Fires)) directly examined; estimated damage £20,000, Commission inspection and oversight, German government possession pending completed delivery, and undetermined cause. Exact fire date and physical damage withheld; dossier's omission of monetary estimate corrected.
+- **Accepted with attribution:** [USNI Proceedings, August 1922](https://www.usni.org/magazines/proceedings/1922/august/professional-notes) describes purchase and completion supervision; prior review relied on indexed text because direct access was blocked. Original contractual instruments not examined; no precise terms inferred.
+- **Already present:** [Royal Museums Greenwich PEA0104](https://www.rmg.co.uk/collections/objects/rmgc-object-563656), circa-1922 brochure, supports marketing language rather than technical ranking. Existing citation retained; physical brochure not examined.
+- **Scope:** Curator approved controlled incorporation. Original dossier remains model_extraction_only; claim-level review only, not whole-guide certification. Publication pending merge.
+
+
 ### RMS Titanic — dossier run 46185529841 (2026-11-29; editorial PR pending)
 
 - **Accepted / clarified:** British Wreck Commissioner's Report, Senate Document 933, p. 11, records 46,328 GRT, 21,831 NRT, official number 131428, Liverpool, registered length 852.5 ft and breadth 92.5 ft. Preserve overall length separately; Wilding's rounded gross figure is 46,329. https://www.govinfo.gov/content/pkg/SERIALSET-06179_00_00-019-0933-0000/pdf/SERIALSET-06179_00_00-019-0933-0000.pdf
