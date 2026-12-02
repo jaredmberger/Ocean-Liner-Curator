@@ -20,6 +20,14 @@ Disposition terms:
 
 ## Recent claim-level reviews
 
+### RMS Lusitania — dossier run 46866599430 (2026-12-02; editorial PR pending)
+
+- **Accepted with attribution:** [Passenger report](https://www.titanicinquiry.org/Lusitania/Report/Reppax.php) and [crew report](https://www.titanicinquiry.org/Lusitania/Report/Repcrew.php), digital transcriptions of the 1915 inquiry, support 1,959 aboard and 1,198 lost. Other reconciliations may differ; original HMSO print not inspected.
+- **Accepted:** [Lansing Papers, document 339](https://history.state.gov/historicaldocuments/frus1914-20v01/d339) documents the Embassy notice dated April 22 and published May 1, 1915; newspaper facsimile not independently examined.
+- **Accepted with qualification:** [Lansing Papers, document 384](https://history.state.gov/historicaldocuments/frus1914-20v01/d384) documents declared munitions, contemporary regulatory treatment and inspection limitations. Underlying affidavits not examined; no inference about the second explosion.
+- **Scope:** Curator approved controlled incorporation on December 2. Original dossier remains model_extraction_only; claim-level review only, not whole-guide certification. Publication pending merge.
+
+
 ### SS Bismarck (1914) — dossier run 46561755455 (2026-11-30; editorial PR pending)
 
 - **Accepted / corrected:** [Hansard, 28 October 1920](https://hansard.parliament.uk/Commons/1920-10-28/debates/c6b7b413-7fef-48fc-9b13-59fe0629ad9d/Ex-GermanVessels(Fires)) directly examined; estimated damage £20,000, Commission inspection and oversight, German government possession pending completed delivery, and undetermined cause. Exact fire date and physical damage withheld; dossier's omission of monetary estimate corrected.
