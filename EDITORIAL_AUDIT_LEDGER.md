@@ -676,3 +676,9 @@ Do not derive coverage percentages from this partial ledger or count source-refe
 - **Accepted with attribution:** October 1903 Cunard Bulletin, six daily editions and summary edition, attributed to The History of Steam Navigation (1903), p. 235; arrival on 10 October not independently confirmed by port records. Surviving issue not directly examined; no priority claim adopted.
 - **Accepted in part:** Huskisson Dock location added; Swansea dismantling in 1910 attributed to Trans-Atlantic Passenger Ships, Past and Present (1947), p. 119. Purchaser Thomas W. Ward withheld pending contemporary sale documentation.
 - **Evidence status:** Controlled partial incorporation approved by curator. Original model_extraction_only dossier remains unverified as a whole; prior review relied partly on indexed extracts, not original facsimiles. Not a full guide audit. PR pending.
+
+### 2026-12-03 — Lancastria research review (run 46866599430)
+
+- Approved: UK Official Number 145943 and Beardmore yard number 557, corroborated by [Lancastria Archive](https://www.lancastria.org.uk/origins/) and [Allen Collection](https://www.benjidog.co.uk/allen/Cunard4.php); secondary records, not original registry verification.
+- Approved: Ministry press release on 26 July 1940 and merchant shipping classification, confirmed in [Hansard, 7 August 1940](https://hansard.parliament.uk/Commons/1940-08-07/debates/b503bee4-366d-45f6-bfcc-54a445643061/MinistryOfInformation); related Commons questions on 31 July. Official release date is not necessarily first British publication.
+- Held: KMGS, identifier type and period unconfirmed; original Mercantile Navy List and Peebles thesis page not independently inspected. Existing length retained pending measurement-basis reconciliation. No change to casualty estimates.
