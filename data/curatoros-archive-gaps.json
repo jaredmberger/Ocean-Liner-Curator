@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:17:28.026Z",
+  "generatedAt": "2026-12-08T22:06:49.999Z",
   "methodology": {
     "purpose": "Surface internal archive signals that merit research without treating low counts as proof of historical underrepresentation.",
     "cautions": [
@@ -15,8 +15,8 @@
     "relationshipCovered": 333,
     "relationshipUncovered": 37,
     "relationshipCoveragePct": 90,
-    "canonicalOperators": 91,
-    "thinOperators": 62,
+    "canonicalOperators": 92,
+    "thinOperators": 63,
     "canonicalYardLocations": 79,
     "guidesWithoutDocumentedYard": 1,
     "eras": 10,
@@ -594,6 +594,11 @@
       },
       {
         "operator": "Built for Beaver Line / Elder Dempster; later Canadian Pacific Line / Canadian Pacific Ocean Services context",
+        "shipCount": 1,
+        "note": "Thin archive representation; research signal only, not proof of historical underrepresentation."
+      },
+      {
+        "operator": "Canadian Pacific — Atlantic steamship service",
         "shipCount": 1,
         "note": "Thin archive representation; research signal only, not proof of historical underrepresentation."
       },
@@ -1354,8 +1359,8 @@
       },
       {
         "name": "Canadian Pacific",
-        "total": 13,
-        "covered": 13,
+        "total": 12,
+        "covered": 12,
         "uncovered": [],
         "uncoveredCount": 0,
         "coveragePct": 100
@@ -1610,6 +1615,14 @@
       },
       {
         "name": "British & North American Royal Mail Steam Packet Company (Cunard Line)",
+        "total": 1,
+        "covered": 1,
+        "uncovered": [],
+        "uncoveredCount": 0,
+        "coveragePct": 100
+      },
+      {
+        "name": "Canadian Pacific — Atlantic steamship service",
         "total": 1,
         "covered": 1,
         "uncovered": [],
