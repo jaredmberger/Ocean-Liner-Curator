@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T07:44:41.018Z",
+  "generatedAt": "2026-12-11T05:25:14.959Z",
   "methodology": {
     "purpose": "Measure structural discoverability of indexable Ocean Liner Curator pages beyond ship-guide-only linkage intelligence.",
     "priorityCategories": [
@@ -72,7 +72,7 @@
       "pages": 372,
       "searchEligible": 372,
       "sitemapListed": 370,
-      "editorialInbound": 897,
+      "editorialInbound": 898,
       "averageEditorialInbound": 2.41
     }
   },
@@ -22655,17 +22655,24 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 2,
-      "editorialInbound": 1,
+      "inboundTotal": 3,
+      "editorialInbound": 2,
       "baselineInbound": 1,
       "byCategory": {
-        "hub": 1
+        "hub": 1,
+        "ship-guide": 1
       },
       "sources": [
         {
           "sourcePath": "cunard-line.html",
           "sourceRoute": "/cunard-line",
           "sourceCategory": "hub",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "ships/rms-ausonia.html",
+          "sourceRoute": "/ships/rms-ausonia",
+          "sourceCategory": "ship-guide",
           "sourceBaseline": false
         }
       ]

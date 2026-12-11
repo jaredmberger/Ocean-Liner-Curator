@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-24T11:43:49.643Z",
+  "generatedAt": "2026-12-11T05:25:11.658Z",
   "methodology": {
     "purpose": "Measure meaningful inbound HTML links to ship guides beyond the master archive, sitemap, and generic discovery surfaces.",
     "exclusions": [
@@ -13,9 +13,9 @@
   "summary": {
     "shipGuides": 370,
     "editorialOrphans": 48,
-    "oneEditorialInbound": 133,
+    "oneEditorialInbound": 132,
     "threePlusEditorialInbound": 80,
-    "totalEditorialInboundLinks": 885,
+    "totalEditorialInboundLinks": 886,
     "averageEditorialInbound": 2.39
   },
   "orphanedShips": [
@@ -724,25 +724,6 @@
       "name": "RMS Alaunia (1913)",
       "slug": "rms-alaunia",
       "url": "/ships/rms-alaunia",
-      "inboundTotal": 2,
-      "editorialInbound": 1,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "hub-history": 1
-      },
-      "sources": [
-        {
-          "sourcePath": "cunard-line.html",
-          "sourceRoute": "/cunard-line",
-          "sourceCategory": "hub-history"
-        }
-      ]
-    },
-    {
-      "name": "RMS Antonia (1922)",
-      "slug": "rms-antonia",
-      "url": "/ships/rms-antonia",
       "inboundTotal": 2,
       "editorialInbound": 1,
       "baselineInbound": 1,
@@ -3797,25 +3778,6 @@
       ]
     },
     {
-      "name": "RMS Antonia (1922)",
-      "slug": "rms-antonia",
-      "url": "/ships/rms-antonia",
-      "inboundTotal": 2,
-      "editorialInbound": 1,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "hub-history": 1
-      },
-      "sources": [
-        {
-          "sourcePath": "cunard-line.html",
-          "sourceRoute": "/cunard-line",
-          "sourceCategory": "hub-history"
-        }
-      ]
-    },
-    {
       "name": "RMS Asturias (1925)",
       "slug": "ss-asturias-1925",
       "url": "/ships/ss-asturias-1925",
@@ -6378,6 +6340,31 @@
         {
           "sourcePath": "ships/rms-aurania.html",
           "sourceRoute": "/ships/rms-aurania",
+          "sourceCategory": "ship-guide"
+        }
+      ]
+    },
+    {
+      "name": "RMS Antonia (1922)",
+      "slug": "rms-antonia",
+      "url": "/ships/rms-antonia",
+      "inboundTotal": 3,
+      "editorialInbound": 2,
+      "baselineInbound": 1,
+      "discoverySurfaceInbound": 0,
+      "byCategory": {
+        "hub-history": 1,
+        "ship-guide": 1
+      },
+      "sources": [
+        {
+          "sourcePath": "cunard-line.html",
+          "sourceRoute": "/cunard-line",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "ships/rms-ausonia.html",
+          "sourceRoute": "/ships/rms-ausonia",
           "sourceCategory": "ship-guide"
         }
       ]
