@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T05:25:14.959Z",
+  "generatedAt": "2026-12-12T15:11:21.826Z",
   "methodology": {
     "purpose": "Measure structural discoverability of indexable Ocean Liner Curator pages beyond ship-guide-only linkage intelligence.",
     "priorityCategories": [
@@ -72,8 +72,8 @@
       "pages": 372,
       "searchEligible": 372,
       "sitemapListed": 370,
-      "editorialInbound": 898,
-      "averageEditorialInbound": 2.41
+      "editorialInbound": 900,
+      "averageEditorialInbound": 2.42
     }
   },
   "signals": {
@@ -23635,13 +23635,19 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 2,
-      "editorialInbound": 1,
+      "inboundTotal": 3,
+      "editorialInbound": 2,
       "baselineInbound": 1,
       "byCategory": {
-        "article-reference": 1
+        "article-reference": 2
       },
       "sources": [
+        {
+          "sourcePath": "christmas-at-sea.html",
+          "sourceRoute": "/christmas-at-sea",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
         {
           "sourcePath": "history-of-major-shipping-lines.html",
           "sourceRoute": "/history-of-major-shipping-lines",
@@ -24146,15 +24152,22 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 4,
-      "editorialInbound": 3,
+      "inboundTotal": 5,
+      "editorialInbound": 4,
       "baselineInbound": 1,
       "byCategory": {
+        "article-reference": 1,
         "collection": 1,
         "comparative-history": 1,
         "ship-guide": 1
       },
       "sources": [
+        {
+          "sourcePath": "christmas-at-sea.html",
+          "sourceRoute": "/christmas-at-sea",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
         {
           "sourcePath": "collections/the-imperator-class-as-a-design-system.html",
           "sourceRoute": "/collections/the-imperator-class-as-a-design-system",

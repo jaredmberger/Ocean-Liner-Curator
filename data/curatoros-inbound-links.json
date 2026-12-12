@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T05:25:11.658Z",
+  "generatedAt": "2026-12-12T15:11:17.230Z",
   "methodology": {
     "purpose": "Measure meaningful inbound HTML links to ship guides beyond the master archive, sitemap, and generic discovery surfaces.",
     "exclusions": [
@@ -13,10 +13,10 @@
   "summary": {
     "shipGuides": 370,
     "editorialOrphans": 48,
-    "oneEditorialInbound": 132,
+    "oneEditorialInbound": 131,
     "threePlusEditorialInbound": 80,
-    "totalEditorialInboundLinks": 886,
-    "averageEditorialInbound": 2.39
+    "totalEditorialInboundLinks": 888,
+    "averageEditorialInbound": 2.4
   },
   "orphanedShips": [
     {
@@ -876,25 +876,6 @@
       "name": "RMS Empress of Australia",
       "slug": "rms-empress-of-australia",
       "url": "/ships/rms-empress-of-australia",
-      "inboundTotal": 2,
-      "editorialInbound": 1,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "hub-history": 1
-      },
-      "sources": [
-        {
-          "sourcePath": "history-of-major-shipping-lines.html",
-          "sourceRoute": "/history-of-major-shipping-lines",
-          "sourceCategory": "hub-history"
-        }
-      ]
-    },
-    {
-      "name": "RMS Empress of Britain",
-      "slug": "rms-empress-of-britain",
-      "url": "/ships/rms-empress-of-britain",
       "inboundTotal": 2,
       "editorialInbound": 1,
       "baselineInbound": 1,
@@ -3930,25 +3911,6 @@
       ]
     },
     {
-      "name": "RMS Empress of Britain",
-      "slug": "rms-empress-of-britain",
-      "url": "/ships/rms-empress-of-britain",
-      "inboundTotal": 2,
-      "editorialInbound": 1,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "hub-history": 1
-      },
-      "sources": [
-        {
-          "sourcePath": "history-of-major-shipping-lines.html",
-          "sourceRoute": "/history-of-major-shipping-lines",
-          "sourceCategory": "hub-history"
-        }
-      ]
-    },
-    {
       "name": "RMS Empress of Canada (1922)",
       "slug": "rms-empress-of-canada",
       "url": "/ships/rms-empress-of-canada",
@@ -6570,6 +6532,31 @@
       ]
     },
     {
+      "name": "RMS Empress of Britain",
+      "slug": "rms-empress-of-britain",
+      "url": "/ships/rms-empress-of-britain",
+      "inboundTotal": 3,
+      "editorialInbound": 2,
+      "baselineInbound": 1,
+      "discoverySurfaceInbound": 0,
+      "byCategory": {
+        "article-reference": 1,
+        "hub-history": 1
+      },
+      "sources": [
+        {
+          "sourcePath": "christmas-at-sea.html",
+          "sourceRoute": "/christmas-at-sea",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "history-of-major-shipping-lines.html",
+          "sourceRoute": "/history-of-major-shipping-lines",
+          "sourceCategory": "hub-history"
+        }
+      ]
+    },
+    {
       "name": "RMS Empress of Ireland",
       "slug": "rms-empress-of-ireland",
       "url": "/ships/rms-empress-of-ireland",
@@ -9005,37 +8992,6 @@
       ]
     },
     {
-      "name": "RMS Majestic",
-      "slug": "rms-majestic",
-      "url": "/ships/rms-majestic",
-      "inboundTotal": 4,
-      "editorialInbound": 3,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "collection": 1,
-        "article-reference": 1,
-        "ship-guide": 1
-      },
-      "sources": [
-        {
-          "sourcePath": "collections/the-imperator-class-as-a-design-system.html",
-          "sourceRoute": "/collections/the-imperator-class-as-a-design-system",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "cunard-vs-white-star-different-atlantic-strategies.html",
-          "sourceRoute": "/cunard-vs-white-star-different-atlantic-strategies",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "ships/timeline-1900-1960.html",
-          "sourceRoute": "/ships/timeline-1900-1960",
-          "sourceCategory": "ship-guide"
-        }
-      ]
-    },
-    {
       "name": "RMS Saxonia (1954)",
       "slug": "rms-saxonia",
       "url": "/ships/rms-saxonia",
@@ -9952,6 +9908,42 @@
           "sourcePath": "white-star-intermediate-liners-and-olympic-class.html",
           "sourceRoute": "/white-star-intermediate-liners-and-olympic-class",
           "sourceCategory": "article-reference"
+        }
+      ]
+    },
+    {
+      "name": "RMS Majestic",
+      "slug": "rms-majestic",
+      "url": "/ships/rms-majestic",
+      "inboundTotal": 5,
+      "editorialInbound": 4,
+      "baselineInbound": 1,
+      "discoverySurfaceInbound": 0,
+      "byCategory": {
+        "article-reference": 2,
+        "collection": 1,
+        "ship-guide": 1
+      },
+      "sources": [
+        {
+          "sourcePath": "christmas-at-sea.html",
+          "sourceRoute": "/christmas-at-sea",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "collections/the-imperator-class-as-a-design-system.html",
+          "sourceRoute": "/collections/the-imperator-class-as-a-design-system",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "cunard-vs-white-star-different-atlantic-strategies.html",
+          "sourceRoute": "/cunard-vs-white-star-different-atlantic-strategies",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "ships/timeline-1900-1960.html",
+          "sourceRoute": "/ships/timeline-1900-1960",
+          "sourceCategory": "ship-guide"
         }
       ]
     },
