@@ -55,6 +55,30 @@ def candidates(ledger):
         guides.append((len(body), file, body))
     return sorted(guides, key=lambda x: (x[0], x[1].name))
 
+class ModelUnavailable(RuntimeError):
+    """A run-wide configuration error; do not repeat for every guide."""
+
+
+def research_model():
+    return os.getenv("RESEARCH_MODEL", "").strip() or "gpt-6.2-sol"
+
+
+def preflight_model():
+    from urllib.parse import quote
+    model = research_model()
+    request = urllib.request.Request(
+        "https://api.openai.com/v1/models/" + quote(model, safe=""),
+        headers={"Authorization": "Bearer " + os.environ["OPENAI_API_KEY"]},
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            json.load(response)
+    except urllib.error.HTTPError as exc:
+        raise ModelUnavailable(f"Model preflight failed for {model}: HTTP {exc.code}. Check model availability and project access.") from exc
+    except (urllib.error.URLError, TimeoutError, ValueError) as exc:
+        raise ModelUnavailable(f"Model preflight could not verify {model}: {type(exc).__name__}") from exc
+
+
 def api_response(payload):
     """Bounded retry of transient API failures; quota exhaustion remains a failure."""
     key = os.environ["OPENAI_API_KEY"]
@@ -71,6 +95,8 @@ def api_response(payload):
                 return json.load(response)
         except urllib.error.HTTPError as exc:
             detail = exc.read(4096).decode("utf-8", errors="replace")
+            if exc.code in (401, 403, 404):
+                raise ModelUnavailable(f"OpenAI API HTTP {exc.code} for {payload['model']}: {detail[:300]}") from exc
             if exc.code == 429 and ("insufficient_quota" in detail or "billing_hard_limit_reached" in detail):
                 raise RuntimeError("OpenAI API quota exhausted; check billing and project limits") from exc
             if exc.code not in (429, 500, 502, 503, 504) or attempt == 4:
@@ -92,7 +118,7 @@ def api_response(payload):
 def research(name, guide):
     key = os.environ["OPENAI_API_KEY"]
     payload = {
-        "model": os.getenv("RESEARCH_MODEL", "gpt-5"),
+        "model": research_model(),
         "tools": [{"type": "web_search"}],
         "max_output_tokens": 7000,
         "reasoning": {"effort": "low"},
@@ -145,7 +171,7 @@ def evidence_register(name, dossier):
         "additionalProperties": False
     }
     payload = {
-        "model": os.getenv("RESEARCH_MODEL", "gpt-5"),
+        "model": research_model(),
         "max_output_tokens": 4000,
         "reasoning": {"effort": "low"},
         "instructions": "Extract up to three research claims from the supplied dossier only. Do not use external knowledge or invent sources. If no actual source URL supports a claim, leave source_url empty. Never assert that a source or claim has been independently verified. Output only the requested JSON.",
@@ -185,15 +211,21 @@ def main():
     selected = candidates(ledger)[:args.count]
     if not selected:
         raise SystemExit("No eligible ship guides found")
+    try:
+        preflight_model()
+    except ModelUnavailable as exc:
+        raise SystemExit(str(exc)) from exc
+    print(f"Research model: {research_model()}", flush=True)
     summary = ["# Historical Research Agent — Review Queue", "", f"Run: {dt.datetime.now(dt.timezone.utc).isoformat()}", "", "Research leads only. No guide files modified. Human verification required.", ""]
     pending = {"schema_version": 1, "entries": {}}
     failures = 0
+    fatal_model_error = False
     for length, file, guide in selected:
         print(f"Investigating {file.name} ({length} characters)", flush=True)
         try:
             dossier = research(file.name, guide)
             path = output / (file.stem + ".md")
-            path.write_text(f"# Research dossier — {file.stem}\n\nSource guide: ships/{file.name}\n\n{dossier}\n", encoding="utf-8")
+            path.write_text(f"# Research dossier — {file.stem}\n\nSource guide: ships/{file.name}\n\nConfigured research model: {research_model()}\n\n{dossier}\n", encoding="utf-8")
             register = evidence_register(file.name, dossier)
             register_path = output / (file.stem + ".evidence.json")
             register_path.write_text(json.dumps(register, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -204,6 +236,13 @@ def main():
                 "dossier": path.name,
                 "notes": "Unverified research leads. Review before incorporation into the authoritative ledger."
             }
+        except ModelUnavailable as exc:
+            fatal_model_error = True
+            failures += 1
+            message = str(exc).replace("\\n", " ")[:500]
+            print(f"::error title=Research model unavailable::{message}", flush=True)
+            summary.append(f"- {file.name}: FAILED ({message}); remaining guides not attempted")
+            break
         except (urllib.error.URLError, TimeoutError, RuntimeError, ValueError) as exc:
             failures += 1
             message = str(exc).replace("\\n", " ")[:500]
@@ -214,6 +253,8 @@ def main():
     print("\n".join(summary), flush=True)
     if failures:
         print(f"::warning::{failures} of {len(selected)} research dossiers failed; successes retained", flush=True)
+    if fatal_model_error:
+        raise SystemExit("Research stopped due to model or API access failure")
     if not pending["entries"]:
         raise SystemExit("No complete research dossiers generated")
 
