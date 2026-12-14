@@ -71,7 +71,7 @@ jobs:
       - name: Produce research dossiers (read-only)
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          RESEARCH_MODEL: gpt-5
+          RESEARCH_MODEL: ${{ vars.RESEARCH_MODEL || 'gpt-6.2-sol' }}
           GUIDE_COUNT: ${{ github.event_name == 'schedule' && '5' || inputs.guide_count }}
         run: python3 scripts/historical-research-agent.py --count "$GUIDE_COUNT"
       - name: Build offline research review dashboard
