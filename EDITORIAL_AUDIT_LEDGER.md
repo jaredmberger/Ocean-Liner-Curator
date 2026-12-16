@@ -20,6 +20,12 @@ Disposition terms:
 
 ## Recent claim-level reviews
 
+### RMS Lancastria — dossier run 49515313368 (2026-12-15; editorial PR pending)
+
+- **Accepted with qualification:** [Royal Museums Greenwich, No Iceberg in Sight](https://www.rmg.co.uk/stories/maritime-history/library-archive/no-iceberg-sight) identifies and illustrates brochure PEB1003. Complete brochure not inspected; exact issue date and itinerary withheld pending item-level documentation or full scan.
+- **Accepted with attribution:** [IWM War Memorials Register 93952](https://memorials.iwm.org.uk/memorial/93952) records the Liverpool Pier Head plaque unveiling on 28 September 2013 and transcribes its inscription. The inscription's figures (2,477 survivors and up to 6,000 deaths) are commemorative wording, not independently reconciled casualty totals. Physical inscription not fully read; seek legible photograph and named reconciliation records for any historical count.
+- **Scope:** Curator approved controlled incorporation on December 15. No change to existing casualty estimates or chronology. Original model_extraction_only dossier remains unverified as a whole; claim-level review only, not whole-guide certification.
+
 ### RMS Lusitania — dossier run 46866599430 (2026-12-02; editorial PR pending)
 
 - **Accepted with attribution:** [Passenger report](https://www.titanicinquiry.org/Lusitania/Report/Reppax.php) and [crew report](https://www.titanicinquiry.org/Lusitania/Report/Repcrew.php), digital transcriptions of the 1915 inquiry, support 1,959 aboard and 1,198 lost. Other reconciliations may differ; original HMSO print not inspected.
