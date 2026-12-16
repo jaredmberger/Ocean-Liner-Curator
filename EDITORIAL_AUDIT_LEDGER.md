@@ -20,6 +20,13 @@ Disposition terms:
 
 ## Recent claim-level reviews
 
+### SS Laurentic (1927) — dossier run 49515313368 (2026-12-15; editorial PR pending)
+
+- **Accepted with qualification:** [GG Archives passenger list, 27 February 1930](https://www.ggarchives.com/OT/PLs/WSL/Laurentic-PassengerList-1930-02-27.html) documents Tourist Third Cabin cruise ephemera and an advertised New York–Southampton itinerary via Mediterranean ports including Naples and Alexandria. Reproduction text reviewed; original itinerary page and actual port calls not independently established.
+- **Accepted as source reference:** [Lloyd's Law Reports, volume 53 (1935)](https://www.i-law.com/ilaw/browse_lawreports.htm?name=Lloyd%27s+Law+Reports&volume=53&year=1935), The “Napier Star” (1935) 53 Ll L Rep 75, indexes collision issues including speed, whistle signals, helm action and collision regulations. Full judgment not inspected; party submissions are not findings and liability is withheld. Existing collision date and casualty figures not newly audited.
+- **Accepted with additional detail:** [Naval War Diary, January 1940, printed p. 43](https://sccd.royalnavy.mod.uk/-/media/rnweb/locations-and-operations/navy-historical-branch/pdfs/1940/war_diary_naval_1940_01.pdf?rev=84693c4df4814bc1b0576adfd4daf4dd#page=44) records grounding north of Islay Light on 6 January, refloating on 7 January and docking at Belfast on 8 January, with double-bottom damage and flooding of No. 12 hold. Retrieved diary text reviewed; visual page cross-check unsuccessful. Repair completion and return-to-duty dates withheld pending naval signals or dockyard records.
+- **Scope:** Curator approved controlled incorporation on December 15. Technical particulars and loss narrative unchanged. Original model_extraction_only dossier remains unverified as a whole; claim-level review only, not whole-guide certification.
+
 ### RMS Lancastria — dossier run 49515313368 (2026-12-15; editorial PR pending)
 
 - **Accepted with qualification:** [Royal Museums Greenwich, No Iceberg in Sight](https://www.rmg.co.uk/stories/maritime-history/library-archive/no-iceberg-sight) identifies and illustrates brochure PEB1003. Complete brochure not inspected; exact issue date and itinerary withheld pending item-level documentation or full scan.
