@@ -20,6 +20,13 @@ Disposition terms:
 
 ## Recent claim-level reviews
 
+### NYK Hikawa Maru — dossier run 49906115301 (2026-12-17; editorial PR pending)
+
+- **Accepted, archival locator:** [NARA M1383 roll list, p. 5](https://www.archives.gov/files/research/microfilm/m1383.pdf#page=5), RG 85, roll 261 opens with Hikawa Maru on 28 April 1941. Original manifest, frame, passenger names, itinerary and final prewar call remain unverified.
+- **Accepted, institutional record:** [Agency for Cultural Affairs designation no. 194](https://kunishitei.bunka.go.jp/heritage/detail/201/00011742), 17 August 2016, identifies eight logs/other records and 455 drawings at Mitsubishi Archives. Individual items and fitting histories not inspected.
+- **Accepted with revision:** same retrospective designation reports original cabin capacity 282 (75/69/138); [NYK history](https://hikawamaru.nyk.com/en/history.html) documents October 1931 third-class expansion and lists 286; [CombinedFleet](https://www.combinedfleet.com/Hikawa_t.htm) gives 331 in completion entry. Guide now attributes 282 to designation, preserves competing figures, and leaves their configurations unresolved. Original accommodation plans or certificates and item-level archives remain research priorities.
+- **Scope:** selected claims only; no whole-guide audit. User approved integration on 2026-12-17. Original model extraction is not itself verified evidence.
+
 ### SS Laurentic (1927) — dossier run 49515313368 (2026-12-15; editorial PR pending)
 
 - **Accepted with qualification:** [GG Archives passenger list, 27 February 1930](https://www.ggarchives.com/OT/PLs/WSL/Laurentic-PassengerList-1930-02-27.html) documents Tourist Third Cabin cruise ephemera and an advertised New York–Southampton itinerary via Mediterranean ports including Naples and Alexandria. Reproduction text reviewed; original itinerary page and actual port calls not independently established.
