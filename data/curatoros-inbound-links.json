@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T15:11:17.230Z",
+  "generatedAt": "2026-12-18T00:47:46.312Z",
   "methodology": {
     "purpose": "Measure meaningful inbound HTML links to ship guides beyond the master archive, sitemap, and generic discovery surfaces.",
     "exclusions": [
@@ -15,7 +15,7 @@
     "editorialOrphans": 48,
     "oneEditorialInbound": 131,
     "threePlusEditorialInbound": 80,
-    "totalEditorialInboundLinks": 888,
+    "totalEditorialInboundLinks": 889,
     "averageEditorialInbound": 2.4
   },
   "orphanedShips": [
@@ -11838,17 +11838,22 @@
       "name": "SS Normandie",
       "slug": "ss-normandie",
       "url": "/ships/ss-normandie",
-      "inboundTotal": 20,
-      "editorialInbound": 19,
+      "inboundTotal": 21,
+      "editorialInbound": 20,
       "baselineInbound": 1,
       "discoverySurfaceInbound": 0,
       "byCategory": {
+        "article-reference": 6,
         "collection": 5,
         "hub-history": 6,
-        "article-reference": 5,
         "ship-guide": 3
       },
       "sources": [
+        {
+          "sourcePath": "christmas-at-sea.html",
+          "sourceRoute": "/christmas-at-sea",
+          "sourceCategory": "article-reference"
+        },
         {
           "sourcePath": "collections/dining-rooms-lounges-and-ritual-at-sea.html",
           "sourceRoute": "/collections/dining-rooms-lounges-and-ritual-at-sea",
