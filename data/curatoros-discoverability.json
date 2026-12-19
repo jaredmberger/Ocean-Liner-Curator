@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:46:19.583Z",
+  "generatedAt": "2026-12-19T01:08:04.347Z",
   "methodology": {
     "purpose": "Measure structural discoverability of indexable Ocean Liner Curator pages beyond ship-guide-only linkage intelligence.",
     "priorityCategories": [
@@ -30,7 +30,7 @@
       "pages": 202,
       "searchEligible": 201,
       "sitemapListed": 98,
-      "editorialInbound": 1634,
+      "editorialInbound": 1635,
       "averageEditorialInbound": 8.09
     },
     "bridge-page": {
@@ -5639,14 +5639,21 @@
       "searchEligible": true,
       "sitemapListed": false,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 4,
-      "editorialInbound": 3,
+      "inboundTotal": 5,
+      "editorialInbound": 4,
       "baselineInbound": 1,
       "byCategory": {
+        "ship-guide": 1,
         "article-reference": 2,
         "bridge-page": 1
       },
       "sources": [
+        {
+          "sourcePath": "ships/ss-us.html",
+          "sourceRoute": "/ships/ss-us",
+          "sourceCategory": "ship-guide",
+          "sourceBaseline": false
+        },
         {
           "sourcePath": "ss-united-states-specifications.html",
           "sourceRoute": "/ss-united-states-specifications",
