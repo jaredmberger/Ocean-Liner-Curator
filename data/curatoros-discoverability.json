@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T01:08:04.347Z",
+  "generatedAt": "2026-12-20T02:27:42.742Z",
   "methodology": {
     "purpose": "Measure structural discoverability of indexable Ocean Liner Curator pages beyond ship-guide-only linkage intelligence.",
     "priorityCategories": [
@@ -72,7 +72,7 @@
       "pages": 372,
       "searchEligible": 372,
       "sitemapListed": 370,
-      "editorialInbound": 901,
+      "editorialInbound": 902,
       "averageEditorialInbound": 2.42
     }
   },
@@ -28531,14 +28531,14 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 10,
-      "editorialInbound": 9,
+      "inboundTotal": 11,
+      "editorialInbound": 10,
       "baselineInbound": 1,
       "byCategory": {
         "collection": 2,
         "article-reference": 5,
         "comparative-history": 1,
-        "ship-guide": 1
+        "ship-guide": 2
       },
       "sources": [
         {
@@ -28575,6 +28575,12 @@
           "sourcePath": "ships/ocean-liner-evolution-map.html",
           "sourceRoute": "/ships/ocean-liner-evolution-map",
           "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "ships/ss-us.html",
+          "sourceRoute": "/ships/ss-us",
+          "sourceCategory": "ship-guide",
           "sourceBaseline": false
         },
         {
