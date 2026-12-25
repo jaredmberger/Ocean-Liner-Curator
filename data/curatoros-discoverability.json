@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T02:27:42.742Z",
+  "generatedAt": "2026-12-25T08:46:23.211Z",
   "methodology": {
     "purpose": "Measure structural discoverability of indexable Ocean Liner Curator pages beyond ship-guide-only linkage intelligence.",
     "priorityCategories": [
@@ -30,8 +30,8 @@
       "pages": 202,
       "searchEligible": 201,
       "sitemapListed": 98,
-      "editorialInbound": 1635,
-      "averageEditorialInbound": 8.09
+      "editorialInbound": 1636,
+      "averageEditorialInbound": 8.1
     },
     "bridge-page": {
       "pages": 11,
@@ -72,8 +72,8 @@
       "pages": 372,
       "searchEligible": 372,
       "sitemapListed": 370,
-      "editorialInbound": 902,
-      "averageEditorialInbound": 2.42
+      "editorialInbound": 903,
+      "averageEditorialInbound": 2.43
     }
   },
   "signals": {
@@ -913,17 +913,24 @@
       "searchEligible": true,
       "sitemapListed": false,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 2,
-      "editorialInbound": 1,
+      "inboundTotal": 3,
+      "editorialInbound": 2,
       "baselineInbound": 1,
       "byCategory": {
-        "article-reference": 1
+        "article-reference": 1,
+        "ship-guide": 1
       },
       "sources": [
         {
           "sourcePath": "institutional.html",
           "sourceRoute": "/institutional",
           "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "ships/rms-stratheden.html",
+          "sourceRoute": "/ships/rms-stratheden",
+          "sourceCategory": "ship-guide",
           "sourceBaseline": false
         }
       ]
@@ -25537,13 +25544,20 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 5,
-      "editorialInbound": 3,
+      "inboundTotal": 6,
+      "editorialInbound": 4,
       "baselineInbound": 2,
       "byCategory": {
+        "article-reference": 1,
         "ship-guide": 3
       },
       "sources": [
+        {
+          "sourcePath": "christmas-at-sea.html",
+          "sourceRoute": "/christmas-at-sea",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
         {
           "sourcePath": "ships/ss-strathaird.html",
           "sourceRoute": "/ships/ss-strathaird",

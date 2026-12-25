@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T02:27:39.605Z",
+  "generatedAt": "2026-12-25T08:46:20.563Z",
   "methodology": {
     "purpose": "Measure meaningful inbound HTML links to ship guides beyond the master archive, sitemap, and generic discovery surfaces.",
     "exclusions": [
@@ -15,7 +15,7 @@
     "editorialOrphans": 48,
     "oneEditorialInbound": 131,
     "threePlusEditorialInbound": 80,
-    "totalEditorialInboundLinks": 890,
+    "totalEditorialInboundLinks": 891,
     "averageEditorialInbound": 2.41
   },
   "orphanedShips": [
@@ -9983,41 +9983,6 @@
       ]
     },
     {
-      "name": "RMS Stratheden (1937)",
-      "slug": "rms-stratheden",
-      "url": "/ships/rms-stratheden",
-      "inboundTotal": 5,
-      "editorialInbound": 4,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "article-reference": 1,
-        "ship-guide": 3
-      },
-      "sources": [
-        {
-          "sourcePath": "collections.html",
-          "sourceRoute": "/collections",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "ships/ss-strathaird.html",
-          "sourceRoute": "/ships/ss-strathaird",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "ships/ss-strathallan.html",
-          "sourceRoute": "/ships/ss-strathallan",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "ships/ss-strathmore.html",
-          "sourceRoute": "/ships/ss-strathmore",
-          "sourceCategory": "ship-guide"
-        }
-      ]
-    },
-    {
       "name": "RMS Strathmore",
       "slug": "ss-strathmore",
       "url": "/ships/ss-strathmore",
@@ -10384,6 +10349,46 @@
           "sourcePath": "white-star-line.html",
           "sourceRoute": "/white-star-line",
           "sourceCategory": "hub-history"
+        }
+      ]
+    },
+    {
+      "name": "RMS Stratheden (1937)",
+      "slug": "rms-stratheden",
+      "url": "/ships/rms-stratheden",
+      "inboundTotal": 6,
+      "editorialInbound": 5,
+      "baselineInbound": 1,
+      "discoverySurfaceInbound": 0,
+      "byCategory": {
+        "article-reference": 2,
+        "ship-guide": 3
+      },
+      "sources": [
+        {
+          "sourcePath": "christmas-at-sea.html",
+          "sourceRoute": "/christmas-at-sea",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "collections.html",
+          "sourceRoute": "/collections",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "ships/ss-strathaird.html",
+          "sourceRoute": "/ships/ss-strathaird",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "ships/ss-strathallan.html",
+          "sourceRoute": "/ships/ss-strathallan",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "ships/ss-strathmore.html",
+          "sourceRoute": "/ships/ss-strathmore",
+          "sourceCategory": "ship-guide"
         }
       ]
     },
