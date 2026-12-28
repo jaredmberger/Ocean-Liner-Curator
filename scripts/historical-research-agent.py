@@ -44,15 +44,25 @@ def load_ledger():
 def candidates(ledger):
     guides = []
     reviewed = ledger["entries"]
+    if not GUIDES.is_dir():
+        raise RuntimeError(f"Guide directory missing: {GUIDES}")
+    total = reviewed_count = short_count = 0
     for file in GUIDES.glob("*.html"):
-        if file.name in reviewed:
-            continue  # Earlier investigation recorded in persistent reviewed ledger.
+        total += 1
         raw = file.read_text(encoding="utf-8", errors="replace")
         body = text_only(raw)
         if len(body) < 250:
+            short_count += 1
+            continue
+        if file.name in reviewed:
+            reviewed_count += 1
             continue
         # Prioritize less-developed narrative; deterministic, not a verdict on quality.
         guides.append((len(body), file, body))
+    print(f"Guide inventory: {total} HTML files; {reviewed_count} previously investigated; "
+          f"{short_count} below minimum text length; {len(guides)} eligible.", flush=True)
+    if total == 0 or total == short_count:
+        raise RuntimeError("No researchable guide inventory found; check checkout and guide paths.")
     return sorted(guides, key=lambda x: (x[0], x[1].name))
 
 class ModelUnavailable(RuntimeError):
@@ -210,7 +220,18 @@ def main():
     ledger = load_ledger()
     selected = candidates(ledger)[:args.count]
     if not selected:
-        raise SystemExit("No eligible ship guides found")
+        summary = [
+            "# Historical Research Agent — Initial Research Complete", "",
+            f"Run: {dt.datetime.now(dt.timezone.utc).isoformat()}", "",
+            "All researchable guides are already recorded in the investigation ledger.",
+            "No new dossiers were generated. No API calls, ledger edits or guide changes were made.",
+            "New guides will become eligible automatically.", ""
+        ]
+        (output / "README.md").write_text("\n".join(summary), encoding="utf-8")
+        (output / "proposed-ledger-additions.json").write_text(
+            json.dumps({"schema_version": 1, "entries": {}}, indent=2) + "\n", encoding="utf-8")
+        print("\n".join(summary), flush=True)
+        return
     try:
         preflight_model()
     except ModelUnavailable as exc:
