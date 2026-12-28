@@ -20,6 +20,8 @@ const queries = [
   'Queen Mary', 'Queen Mary 2',
   'Mauretania', 'Mauretania 1939',
   'Deutschland', 'America',
+  'Pilsudski', 'Piłsudski', 'MS Pilsudski (1935)',
+  'Ile de France', 'Île de France',
   'USL', 'NDL', 'NGL', 'CGT', 'HAL', 'HAPAG', 'NYK', 'CWS',
   'White Star Line', 'The White Star Line',
   'Art Deco', 'interiors', 'immigration', 'troop transport', 'ships used as troop transports',
@@ -78,6 +80,16 @@ assert.equal(byQuery('America').top[0].title, 'SS America (1940)', 'Generic-word
 
 for (const query of ['USL','NDL','NGL','CGT','HAL','HAPAG','NYK','CWS']) {
   assert.ok(byQuery(query).count > 0, `Common shipping-line alias should return results: ${query}`);
+}
+
+for (const query of ['Pilsudski', 'Piłsudski', 'MS Pilsudski (1935)']) {
+  assert.equal(byQuery(query).top[0]?.url, 'https://oceanliners.net/ships/ms-pilsudski',
+    `Polish spelling variant should rank the historical ship first: ${query}`);
+  assert.ok(byQuery(query).top[0].title.includes('Piłsudski'), 'Display title must retain the Polish spelling');
+}
+for (const query of ['Ile de France', 'Île de France']) {
+  assert.equal(byQuery(query).top[0]?.url, 'https://oceanliners.net/ships/ss-ile-de-france',
+    `French spelling variant should rank the historical ship first: ${query}`);
 }
 
 const whiteStar = byQuery('White Star Line');
