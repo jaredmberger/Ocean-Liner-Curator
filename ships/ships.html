@@ -8379,6 +8379,13 @@ window.OLC.onReady("Ship archive filters", function(){
     return (s || "").toLowerCase().replace(/\s+/g," ").trim();
   }
 
+  // Search-only folding: preserve displayed names and existing line filter keys.
+  function searchNorm(s){
+    return (s || "").normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+    .replace(/[łøđðıæœßþ]/g, char => ({ ł:'l', ø:'o', đ:'d', ð:'d', ı:'i', æ:'ae', œ:'oe', ß:'ss', þ:'th' })[char])
+      .replace(/\s+/g, " ").trim();
+  }
+
   function getTitle(card){
     return card.querySelector(".guide-title")?.textContent?.trim() || "";
   }
@@ -8408,7 +8415,7 @@ window.OLC.onReady("Ship archive filters", function(){
   }
 
   function getSearchText(card){
-  return norm([
+  return searchNorm([
     getTitle(card),
     getMeta(card),
     card.dataset.aliases || "",
@@ -8428,7 +8435,7 @@ window.OLC.onReady("Ship archive filters", function(){
   ]);
 
   function expandSearchAlias(value){
-    const key = norm(value);
+    const key = searchNorm(value);
     return SEARCH_ALIASES.get(key) || key;
   }
 
@@ -8589,7 +8596,7 @@ function firstLetterOf(title){
      Apply filters
   ========================= */
   function apply(){
-    const q = norm(input ? input.value : "");
+    const q = searchNorm(input ? input.value : "");
     let shown = 0;
 
     cards.forEach(card => {
@@ -8606,7 +8613,7 @@ const groups = rawQuery
   .split(",")
   .map(group =>
     expandSearchAlias(
-      norm(group)
+      searchNorm(group)
         .replace(/\b(rms|ss|mv|hmhs|rmmv|tss|ms)\b/g, "")
         .trim()
     )
