@@ -1,5 +1,7 @@
 export function normalizeSearchKey(value) {
-  return value.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase()
+  // NFD does not decompose letters such as Polish ł; fold them explicitly.
+  return value.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
+    .replace(/[łøđðıæœßþ]/g, char => ({ ł:'l', ø:'o', đ:'d', ð:'d', ı:'i', æ:'ae', œ:'oe', ß:'ss', þ:'th' })[char])
     .replace(/[^a-z0-9]+/g,' ').trim();
 }
 

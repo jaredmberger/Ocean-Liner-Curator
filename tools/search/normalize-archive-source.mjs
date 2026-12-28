@@ -1,6 +1,7 @@
 import { readFile } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { runInNewContext } from 'node:vm';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, '../..');
@@ -52,6 +53,19 @@ assert(
   /function getSearchText\(card\)[\s\S]*?dataset\.aliases[\s\S]*?guide-desc[\s\S]*?\.join\(" "\)/.test(html),
   'Ship Archive source search must include explicit identity aliases and .guide-desc text.'
 );
+
+// Exercise the actual search-folding helper from the inline archive script.
+const searchNormSource = html.match(/  function searchNorm\(s\)\{[\s\S]*?\n  \}/)?.[0];
+assert(searchNormSource, 'Ship Archive search normalization helper is missing.');
+const searchNorm = runInNewContext(searchNormSource + '\nsearchNorm;');
+const polishCard = guideCards.find(card => card.includes('href="/ships/ms-pilsudski.html"'));
+assert(polishCard?.includes('MS Piłsudski'), 'Preserve the original Polish display name.');
+for (const query of ['Pilsudski', 'Piłsudski']) {
+  assert(searchNorm('MS Piłsudski').includes(searchNorm(query)), 'Archive search must match both spellings: ' + query);
+}
+assert(searchNorm('Île de France') === searchNorm('Ile de France'), 'Archive search must fold combining accents.');
+assert(/function getSearchText\(card\)\{\s*return searchNorm\(/.test(html), 'Archive haystack must use the search normalization helper.');
+assert(/searchNorm\(group\)/.test(html), 'Archive query must use the search normalization helper.');
 
 const requiredIdentityAliases = [
   ['Vaterland', '/ships/ss-leviathan.html'],
