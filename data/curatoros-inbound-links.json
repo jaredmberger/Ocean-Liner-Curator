@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:52:24.010Z",
+  "generatedAt": "2026-12-30T09:53:59.143Z",
   "methodology": {
     "purpose": "Measure meaningful inbound HTML links to ship guides beyond the master archive, sitemap, and generic discovery surfaces.",
     "exclusions": [
@@ -13,10 +13,10 @@
   "summary": {
     "shipGuides": 370,
     "editorialOrphans": 48,
-    "oneEditorialInbound": 131,
-    "threePlusEditorialInbound": 80,
-    "totalEditorialInboundLinks": 892,
-    "averageEditorialInbound": 2.41
+    "oneEditorialInbound": 130,
+    "threePlusEditorialInbound": 81,
+    "totalEditorialInboundLinks": 894,
+    "averageEditorialInbound": 2.42
   },
   "orphanedShips": [
     {
@@ -876,25 +876,6 @@
       "name": "RMS Empress of Australia",
       "slug": "rms-empress-of-australia",
       "url": "/ships/rms-empress-of-australia",
-      "inboundTotal": 2,
-      "editorialInbound": 1,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "hub-history": 1
-      },
-      "sources": [
-        {
-          "sourcePath": "history-of-major-shipping-lines.html",
-          "sourceRoute": "/history-of-major-shipping-lines",
-          "sourceCategory": "hub-history"
-        }
-      ]
-    },
-    {
-      "name": "RMS Empress of Canada (1922)",
-      "slug": "rms-empress-of-canada",
-      "url": "/ships/rms-empress-of-canada",
       "inboundTotal": 2,
       "editorialInbound": 1,
       "baselineInbound": 1,
@@ -3911,25 +3892,6 @@
       ]
     },
     {
-      "name": "RMS Empress of Canada (1922)",
-      "slug": "rms-empress-of-canada",
-      "url": "/ships/rms-empress-of-canada",
-      "inboundTotal": 2,
-      "editorialInbound": 1,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "hub-history": 1
-      },
-      "sources": [
-        {
-          "sourcePath": "history-of-major-shipping-lines.html",
-          "sourceRoute": "/history-of-major-shipping-lines",
-          "sourceCategory": "hub-history"
-        }
-      ]
-    },
-    {
       "name": "RMS Empress of France",
       "slug": "ss-empress-of-france",
       "url": "/ships/ss-empress-of-france",
@@ -6507,31 +6469,6 @@
       ]
     },
     {
-      "name": "RMS Empress of Asia (1913)",
-      "slug": "rms-empress-of-asia",
-      "url": "/ships/rms-empress-of-asia",
-      "inboundTotal": 3,
-      "editorialInbound": 2,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "collection": 1,
-        "hub-history": 1
-      },
-      "sources": [
-        {
-          "sourcePath": "collections/japanese-trans-pacific-liner-history.html",
-          "sourceRoute": "/collections/japanese-trans-pacific-liner-history",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "history-of-major-shipping-lines.html",
-          "sourceRoute": "/history-of-major-shipping-lines",
-          "sourceCategory": "hub-history"
-        }
-      ]
-    },
-    {
       "name": "RMS Empress of Britain",
       "slug": "rms-empress-of-britain",
       "url": "/ships/rms-empress-of-britain",
@@ -6553,6 +6490,31 @@
           "sourcePath": "history-of-major-shipping-lines.html",
           "sourceRoute": "/history-of-major-shipping-lines",
           "sourceCategory": "hub-history"
+        }
+      ]
+    },
+    {
+      "name": "RMS Empress of Canada (1922)",
+      "slug": "rms-empress-of-canada",
+      "url": "/ships/rms-empress-of-canada",
+      "inboundTotal": 3,
+      "editorialInbound": 2,
+      "baselineInbound": 1,
+      "discoverySurfaceInbound": 0,
+      "byCategory": {
+        "hub-history": 1,
+        "ship-guide": 1
+      },
+      "sources": [
+        {
+          "sourcePath": "history-of-major-shipping-lines.html",
+          "sourceRoute": "/history-of-major-shipping-lines",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "ships/rms-empress-of-asia.html",
+          "sourceRoute": "/ships/rms-empress-of-asia",
+          "sourceCategory": "ship-guide"
         }
       ]
     },
@@ -8956,6 +8918,37 @@
         {
           "sourcePath": "ships/ocean-liner-speed-record-table.html",
           "sourceRoute": "/ships/ocean-liner-speed-record-table",
+          "sourceCategory": "ship-guide"
+        }
+      ]
+    },
+    {
+      "name": "RMS Empress of Asia (1913)",
+      "slug": "rms-empress-of-asia",
+      "url": "/ships/rms-empress-of-asia",
+      "inboundTotal": 4,
+      "editorialInbound": 3,
+      "baselineInbound": 1,
+      "discoverySurfaceInbound": 0,
+      "byCategory": {
+        "collection": 1,
+        "hub-history": 1,
+        "ship-guide": 1
+      },
+      "sources": [
+        {
+          "sourcePath": "collections/japanese-trans-pacific-liner-history.html",
+          "sourceRoute": "/collections/japanese-trans-pacific-liner-history",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "history-of-major-shipping-lines.html",
+          "sourceRoute": "/history-of-major-shipping-lines",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "ships/rms-empress-of-canada.html",
+          "sourceRoute": "/ships/rms-empress-of-canada",
           "sourceCategory": "ship-guide"
         }
       ]
