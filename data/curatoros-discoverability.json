@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T07:59:58.457Z",
+  "generatedAt": "2026-12-30T09:52:27.895Z",
   "methodology": {
     "purpose": "Measure structural discoverability of indexable Ocean Liner Curator pages beyond ship-guide-only linkage intelligence.",
     "priorityCategories": [
@@ -17,8 +17,8 @@
     ]
   },
   "summary": {
-    "trackedHtml": 688,
-    "indexablePages": 671,
+    "trackedHtml": 689,
+    "indexablePages": 672,
     "priorityPages": 94,
     "priorityMissingFromSitemap": 6,
     "priorityEditorialOrphans": 1,
@@ -27,11 +27,11 @@
   },
   "categories": {
     "article-reference": {
-      "pages": 202,
-      "searchEligible": 201,
-      "sitemapListed": 98,
-      "editorialInbound": 1637,
-      "averageEditorialInbound": 8.1
+      "pages": 203,
+      "searchEligible": 202,
+      "sitemapListed": 99,
+      "editorialInbound": 1640,
+      "averageEditorialInbound": 8.08
     },
     "bridge-page": {
       "pages": 11,
@@ -44,8 +44,8 @@
       "pages": 39,
       "searchEligible": 39,
       "sitemapListed": 36,
-      "editorialInbound": 276,
-      "averageEditorialInbound": 7.08
+      "editorialInbound": 277,
+      "averageEditorialInbound": 7.1
     },
     "comparative-history": {
       "pages": 33,
@@ -65,14 +65,14 @@
       "pages": 4,
       "searchEligible": 4,
       "sitemapListed": 1,
-      "editorialInbound": 129,
-      "averageEditorialInbound": 32.25
+      "editorialInbound": 130,
+      "averageEditorialInbound": 32.5
     },
     "ship-guide": {
       "pages": 372,
       "searchEligible": 372,
       "sitemapListed": 370,
-      "editorialInbound": 903,
+      "editorialInbound": 904,
       "averageEditorialInbound": 2.43
     }
   },
@@ -1293,13 +1293,20 @@
       "searchEligible": true,
       "sitemapListed": false,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 2,
-      "editorialInbound": 2,
+      "inboundTotal": 3,
+      "editorialInbound": 3,
       "baselineInbound": 0,
       "byCategory": {
+        "article-reference": 1,
         "hub": 2
       },
       "sources": [
+        {
+          "sourcePath": "titanic-before-the-tragedy.html",
+          "sourceRoute": "/titanic-before-the-tragedy",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
         {
           "sourcePath": "titanic.html",
           "sourceRoute": "/titanic",
@@ -10544,6 +10551,36 @@
       ]
     },
     {
+      "path": "titanic-before-the-tragedy.html",
+      "route": "/titanic-before-the-tragedy",
+      "title": "Titanic Before the Tragedy",
+      "category": "article-reference",
+      "searchEligible": true,
+      "sitemapListed": true,
+      "canonicalDiffersFromPhysical": false,
+      "inboundTotal": 2,
+      "editorialInbound": 2,
+      "baselineInbound": 0,
+      "byCategory": {
+        "article-reference": 1,
+        "hub": 1
+      },
+      "sources": [
+        {
+          "sourcePath": "authentic-titanic-postcards.html",
+          "sourceRoute": "/authentic-titanic-postcards",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "titanic.html",
+          "sourceRoute": "/titanic",
+          "sourceCategory": "hub",
+          "sourceBaseline": false
+        }
+      ]
+    },
+    {
       "path": "titanic-myths-that-persist.html",
       "route": "/titanic-myths-that-persist",
       "title": "Titanic Myths That Persist — and Why They Persist",
@@ -16400,11 +16437,11 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 11,
-      "editorialInbound": 9,
+      "inboundTotal": 12,
+      "editorialInbound": 10,
       "baselineInbound": 2,
       "byCategory": {
-        "article-reference": 6,
+        "article-reference": 7,
         "comparative-history": 1,
         "hub": 2
       },
@@ -16418,6 +16455,12 @@
         {
           "sourcePath": "ships/titanic-southampton-to-rescue-timeline.html",
           "sourceRoute": "/ships/titanic-southampton-to-rescue-timeline",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "titanic-before-the-tragedy.html",
+          "sourceRoute": "/titanic-before-the-tragedy",
           "sourceCategory": "article-reference",
           "sourceBaseline": false
         },
@@ -21024,11 +21067,11 @@
       "searchEligible": true,
       "sitemapListed": false,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 32,
-      "editorialInbound": 28,
+      "inboundTotal": 33,
+      "editorialInbound": 29,
       "baselineInbound": 4,
       "byCategory": {
-        "article-reference": 21,
+        "article-reference": 22,
         "collection": 1,
         "hub": 2,
         "comparative-history": 2,
@@ -21092,6 +21135,12 @@
         {
           "sourcePath": "ships/titanic-southampton-to-rescue-timeline.html",
           "sourceRoute": "/ships/titanic-southampton-to-rescue-timeline",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "titanic-before-the-tragedy.html",
+          "sourceRoute": "/titanic-before-the-tragedy",
           "sourceCategory": "article-reference",
           "sourceBaseline": false
         },
@@ -25741,11 +25790,11 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 27,
-      "editorialInbound": 26,
+      "inboundTotal": 28,
+      "editorialInbound": 27,
       "baselineInbound": 1,
       "byCategory": {
-        "article-reference": 12,
+        "article-reference": 13,
         "collection": 6,
         "comparative-history": 4,
         "ship-guide": 2,
@@ -25870,6 +25919,12 @@
           "sourcePath": "standardized-sister-ships-vs-revised-sisters.html",
           "sourceRoute": "/standardized-sister-ships-vs-revised-sisters",
           "sourceCategory": "comparative-history",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "titanic-before-the-tragedy.html",
+          "sourceRoute": "/titanic-before-the-tragedy",
+          "sourceCategory": "article-reference",
           "sourceBaseline": false
         },
         {
