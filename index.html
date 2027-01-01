@@ -4,9 +4,9 @@
 <style>
   html { background:#0a1110; }
 
-/* Christmas at Sea — seasonal exhibition, 2026 */
+/* The Atlantic in Winter — seasonal exhibition, 2027 */
 /* Match the homepage path cards' native translucent glass styling. */
-.christmas-at-sea{
+.winter-atlantic{
   position:relative;
   isolation:isolate;
   margin:2.25rem auto 2.75rem;
@@ -16,14 +16,14 @@
   backdrop-filter:blur(2px);
   -webkit-backdrop-filter:blur(2px);
   background:
-    radial-gradient(500px 260px at 50% 0%,rgba(191,164,106,0.12),transparent 70%),
+    radial-gradient(500px 260px at 50% 0%,rgba(125,157,178,0.17),transparent 70%),
     rgba(10,17,16,0.34);
   border:1px solid rgba(191,164,106,0.22);
   border-radius:16px;
   box-shadow:0 10px 24px rgba(0,0,0,0.32);
   overflow:hidden;
 }
-.christmas-at-sea::before{
+.winter-atlantic::before{
   content:"";
   position:absolute;
   inset:6px;
@@ -31,20 +31,18 @@
   border-radius:12px;
   pointer-events:none;
 }
-.christmas-at-sea .christmas-kicker{font:600 .73rem/1.6 var(--font-sans);letter-spacing:.19em;text-transform:uppercase;color:var(--accent)}
-.christmas-at-sea h2{font-family:'Libre Baskerville',Georgia,serif;font-size:clamp(1.5rem,3.7vw,2.4rem);line-height:1.35;margin:.55rem 0 1rem;color:var(--text)}
-.christmas-at-sea p{max-width:36rem;margin:0 auto 1.25rem;color:var(--muted);line-height:1.75}
-.christmas-at-sea .christmas-garland{display:block;width:min(100%,620px);max-height:180px;object-fit:contain;margin:0 auto .7rem}
-.christmas-at-sea .christmas-flower,.christmas-at-sea .christmas-poinsettia{position:absolute;z-index:-1;width:clamp(90px,18%,150px);height:auto;opacity:.4;pointer-events:none}
-.christmas-at-sea .christmas-flower{left:1.5%;bottom:1.5%}.christmas-at-sea .christmas-poinsettia{right:1.5%;bottom:1.5%}
-.christmas-at-sea .christmas-garland{margin-bottom:.15rem;max-height:155px}
-.christmas-at-sea{padding-top:1.65rem}
-.christmas-at-sea h2{margin:.3rem auto .8rem;text-align:center;width:100%;max-width:100%;padding:0 1rem;box-sizing:border-box;display:block}
-.christmas-at-sea .christmas-link{display:inline-block;color:var(--link);text-decoration:none;border-bottom:1px solid var(--accent);padding:.3rem .2rem;font-weight:600}
-.christmas-at-sea .christmas-link:hover,.christmas-at-sea .christmas-link:focus-visible{color:#fff;border-bottom-color:#fff}
-@media(max-width:560px){.christmas-at-sea{padding:1.6rem 1rem}.christmas-at-sea .christmas-flower,.christmas-at-sea .christmas-poinsettia{opacity:.18;width:100px}.christmas-at-sea .christmas-garland{max-height:115px}}
+.winter-atlantic .winter-kicker{font:600 .73rem/1.6 var(--font-sans);letter-spacing:.19em;text-transform:uppercase;color:var(--accent)}
+.winter-atlantic h2{font-family:'Libre Baskerville',Georgia,serif;font-size:clamp(1.5rem,3.7vw,2.4rem);line-height:1.35;margin:.55rem 0 1rem;color:var(--text)}
+.winter-atlantic p{max-width:36rem;margin:0 auto 1.25rem;color:var(--muted);line-height:1.75}
+.winter-atlantic .winter-laurel{display:block;width:min(100%,620px);height:auto;max-height:180px;object-fit:contain;margin:0 auto .7rem}
+.winter-atlantic .winter-laurel{margin-bottom:.15rem;max-height:155px}
+.winter-atlantic{padding-top:1.65rem}
+.winter-atlantic h2{margin:.3rem auto .8rem;text-align:center;width:100%;max-width:100%;padding:0 1rem;box-sizing:border-box;display:block}
+.winter-atlantic .winter-link{display:inline-block;color:var(--link);text-decoration:none;border-bottom:1px solid var(--accent);padding:.3rem .2rem;font-weight:600}
+.winter-atlantic .winter-link:hover,.winter-atlantic .winter-link:focus-visible{color:#fff;border-bottom-color:#fff}
+@media(max-width:560px){.winter-atlantic{padding:1.6rem 1rem}.winter-atlantic .winter-laurel{max-height:115px}}
 /* Explicitly override inherited homepage heading alignment. */
-.christmas-at-sea #christmas-at-sea-title{display:block!important;position:relative;left:auto;right:auto;transform:none;width:100%;max-width:none;margin:.3rem auto .8rem!important;padding:0 1rem;text-align:center!important;text-indent:0!important;float:none;clear:both}
+.winter-atlantic #winter-atlantic-title{display:block!important;position:relative;left:auto;right:auto;transform:none;width:100%;max-width:none;margin:.3rem auto .8rem!important;padding:0 1rem;text-align:center!important;text-indent:0!important;float:none;clear:both}
 </style>
 
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -2837,15 +2835,13 @@ font-size: 1rem;
   />
 
 
-  <!-- Seasonal editorial feature: artwork files to be added before merging -->
-  <section class="christmas-at-sea" aria-labelledby="christmas-at-sea-title">
-    <img class="christmas-garland" src="/assets/christmas-at-sea/holly-garland.webp" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">
-    <img class="christmas-flower" src="/assets/christmas-at-sea/christmas-roses.webp" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">
-    <img class="christmas-poinsettia" src="/assets/christmas-at-sea/poinsettia.png" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'">
-    <div class="christmas-kicker">A seasonal exhibition</div>
-    <h2 id="christmas-at-sea-title">A Christmas at Sea</h2>
-    <p>Across the great ocean routes, Christmas was observed far from home. Explore the traditions, journeys, and surviving traces of the holiday season aboard passenger liners.</p>
-    <a class="christmas-link" href="/christmas-at-sea.html">Explore Christmas at Sea »</a>
+  <!-- Seasonal editorial feature: Winter 2027 -->
+  <section class="winter-atlantic" aria-labelledby="winter-atlantic-title">
+    <img class="winter-laurel" src="/laurel-2027.png" alt="" width="2039" height="264" loading="lazy" decoding="async">
+    <div class="winter-kicker">A seasonal exhibition</div>
+    <h2 id="winter-atlantic-title">The Atlantic in Winter</h2>
+    <p>Beyond the warmth of the saloons lay an unforgiving ocean. Discover the winter crossings, the ships built to endure them, and the people who kept the Atlantic moving.</p>
+    <a class="winter-link" href="/the-atlantic-in-winter.html">Explore the Winter Atlantic »</a>
   </section>
 
   <!-- "Choose Your Path" (reveal + stagger cards) -->
