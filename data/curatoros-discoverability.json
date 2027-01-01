@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:54:02.481Z",
+  "generatedAt": "2027-01-01T09:29:18.579Z",
   "methodology": {
     "purpose": "Measure structural discoverability of indexable Ocean Liner Curator pages beyond ship-guide-only linkage intelligence.",
     "priorityCategories": [
@@ -17,8 +17,8 @@
     ]
   },
   "summary": {
-    "trackedHtml": 689,
-    "indexablePages": 672,
+    "trackedHtml": 690,
+    "indexablePages": 673,
     "priorityPages": 94,
     "priorityMissingFromSitemap": 6,
     "priorityEditorialOrphans": 1,
@@ -27,11 +27,11 @@
   },
   "categories": {
     "article-reference": {
-      "pages": 203,
-      "searchEligible": 202,
-      "sitemapListed": 99,
-      "editorialInbound": 1640,
-      "averageEditorialInbound": 8.08
+      "pages": 204,
+      "searchEligible": 203,
+      "sitemapListed": 101,
+      "editorialInbound": 1643,
+      "averageEditorialInbound": 8.05
     },
     "bridge-page": {
       "pages": 11,
@@ -72,8 +72,8 @@
       "pages": 372,
       "searchEligible": 372,
       "sitemapListed": 370,
-      "editorialInbound": 906,
-      "averageEditorialInbound": 2.44
+      "editorialInbound": 910,
+      "averageEditorialInbound": 2.45
     }
   },
   "signals": {
@@ -911,7 +911,7 @@
       "title": "A Christmas at Sea",
       "category": "article-reference",
       "searchEligible": true,
-      "sitemapListed": false,
+      "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
       "inboundTotal": 3,
       "editorialInbound": 2,
@@ -4572,11 +4572,11 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 43,
-      "editorialInbound": 39,
+      "inboundTotal": 44,
+      "editorialInbound": 40,
       "baselineInbound": 4,
       "byCategory": {
-        "article-reference": 16,
+        "article-reference": 17,
         "collection": 23
       },
       "sources": [
@@ -4805,6 +4805,12 @@
         {
           "sourcePath": "sources.html",
           "sourceRoute": "/sources",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
           "sourceCategory": "article-reference",
           "sourceBaseline": false
         },
@@ -5576,11 +5582,11 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 4,
-      "editorialInbound": 2,
+      "inboundTotal": 5,
+      "editorialInbound": 3,
       "baselineInbound": 2,
       "byCategory": {
-        "article-reference": 2
+        "article-reference": 3
       },
       "sources": [
         {
@@ -5592,6 +5598,12 @@
         {
           "sourcePath": "history-of-ocean-liners.html",
           "sourceRoute": "/history-of-ocean-liners",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
           "sourceCategory": "article-reference",
           "sourceBaseline": false
         }
@@ -10313,6 +10325,20 @@
       ]
     },
     {
+      "path": "the-atlantic-in-winter.html",
+      "route": "/the-atlantic-in-winter",
+      "title": "The Atlantic in Winter",
+      "category": "article-reference",
+      "searchEligible": true,
+      "sitemapListed": true,
+      "canonicalDiffersFromPhysical": false,
+      "inboundTotal": 2,
+      "editorialInbound": 0,
+      "baselineInbound": 2,
+      "byCategory": {},
+      "sources": []
+    },
+    {
       "path": "collectors-notebook/the-curators-collection.html",
       "route": "/collectors-notebook/the-curators-collection",
       "title": "The Curator’s Collection",
@@ -10882,16 +10908,22 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 2,
-      "editorialInbound": 1,
+      "inboundTotal": 3,
+      "editorialInbound": 2,
       "baselineInbound": 1,
       "byCategory": {
-        "article-reference": 1
+        "article-reference": 2
       },
       "sources": [
         {
           "sourcePath": "designs-interiors.html",
           "sourceRoute": "/designs-interiors",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
           "sourceCategory": "article-reference",
           "sourceBaseline": false
         }
@@ -24338,12 +24370,12 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 28,
-      "editorialInbound": 27,
+      "inboundTotal": 29,
+      "editorialInbound": 28,
       "baselineInbound": 1,
       "byCategory": {
         "comparative-history": 12,
-        "article-reference": 8,
+        "article-reference": 9,
         "collection": 2,
         "hub": 2,
         "ship-guide": 1,
@@ -24486,6 +24518,12 @@
           "sourcePath": "steam-turbine-vs-diesel-motor-liners.html",
           "sourceRoute": "/steam-turbine-vs-diesel-motor-liners",
           "sourceCategory": "comparative-history",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
+          "sourceCategory": "article-reference",
           "sourceBaseline": false
         },
         {
@@ -25140,11 +25178,11 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 28,
-      "editorialInbound": 27,
+      "inboundTotal": 29,
+      "editorialInbound": 28,
       "baselineInbound": 1,
       "byCategory": {
-        "article-reference": 14,
+        "article-reference": 15,
         "comparative-history": 6,
         "collection": 4,
         "hub": 1,
@@ -25287,6 +25325,12 @@
           "sourcePath": "steam-turbine-vs-diesel-motor-liners.html",
           "sourceRoute": "/steam-turbine-vs-diesel-motor-liners",
           "sourceCategory": "comparative-history",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
+          "sourceCategory": "article-reference",
           "sourceBaseline": false
         },
         {
@@ -25804,11 +25848,11 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 28,
-      "editorialInbound": 27,
+      "inboundTotal": 29,
+      "editorialInbound": 28,
       "baselineInbound": 1,
       "byCategory": {
-        "article-reference": 13,
+        "article-reference": 14,
         "collection": 6,
         "comparative-history": 4,
         "ship-guide": 2,
@@ -25933,6 +25977,12 @@
           "sourcePath": "standardized-sister-ships-vs-revised-sisters.html",
           "sourceRoute": "/standardized-sister-ships-vs-revised-sisters",
           "sourceCategory": "comparative-history",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
+          "sourceCategory": "article-reference",
           "sourceBaseline": false
         },
         {
@@ -29782,11 +29832,11 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 3,
-      "editorialInbound": 2,
+      "inboundTotal": 4,
+      "editorialInbound": 3,
       "baselineInbound": 1,
       "byCategory": {
-        "article-reference": 2
+        "article-reference": 3
       },
       "sources": [
         {
@@ -29798,6 +29848,12 @@
         {
           "sourcePath": "history-of-major-shipping-lines.html",
           "sourceRoute": "/history-of-major-shipping-lines",
+          "sourceCategory": "article-reference",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
           "sourceCategory": "article-reference",
           "sourceBaseline": false
         }

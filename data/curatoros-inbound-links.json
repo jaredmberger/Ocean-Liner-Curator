@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T09:53:59.143Z",
+  "generatedAt": "2027-01-01T09:29:15.732Z",
   "methodology": {
     "purpose": "Measure meaningful inbound HTML links to ship guides beyond the master archive, sitemap, and generic discovery surfaces.",
     "exclusions": [
@@ -14,9 +14,9 @@
     "shipGuides": 370,
     "editorialOrphans": 48,
     "oneEditorialInbound": 130,
-    "threePlusEditorialInbound": 81,
-    "totalEditorialInboundLinks": 894,
-    "averageEditorialInbound": 2.42
+    "threePlusEditorialInbound": 82,
+    "totalEditorialInboundLinks": 898,
+    "averageEditorialInbound": 2.43
   },
   "orphanedShips": [
     {
@@ -7904,31 +7904,6 @@
       ]
     },
     {
-      "name": "SS La Touraine (1891)",
-      "slug": "ss-la-touraine",
-      "url": "/ships/ss-la-touraine",
-      "inboundTotal": 3,
-      "editorialInbound": 2,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "article-reference": 1,
-        "hub-history": 1
-      },
-      "sources": [
-        {
-          "sourcePath": "french-line.html",
-          "sourceRoute": "/french-line",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "history-of-major-shipping-lines.html",
-          "sourceRoute": "/history-of-major-shipping-lines",
-          "sourceCategory": "hub-history"
-        }
-      ]
-    },
-    {
       "name": "SS Lafayette (1915)",
       "slug": "ss-lafayette",
       "url": "/ships/ss-lafayette",
@@ -9282,6 +9257,36 @@
           "sourcePath": "ships/ocean-liner-evolution-map.html",
           "sourceRoute": "/ships/ocean-liner-evolution-map",
           "sourceCategory": "ship-guide"
+        }
+      ]
+    },
+    {
+      "name": "SS La Touraine (1891)",
+      "slug": "ss-la-touraine",
+      "url": "/ships/ss-la-touraine",
+      "inboundTotal": 4,
+      "editorialInbound": 3,
+      "baselineInbound": 1,
+      "discoverySurfaceInbound": 0,
+      "byCategory": {
+        "article-reference": 2,
+        "hub-history": 1
+      },
+      "sources": [
+        {
+          "sourcePath": "french-line.html",
+          "sourceRoute": "/french-line",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "history-of-major-shipping-lines.html",
+          "sourceRoute": "/history-of-major-shipping-lines",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
+          "sourceCategory": "article-reference"
         }
       ]
     },
@@ -11955,462 +11960,6 @@
       ]
     },
     {
-      "name": "RMS Mauretania",
-      "slug": "rms-mauretania",
-      "url": "/ships/rms-mauretania",
-      "inboundTotal": 28,
-      "editorialInbound": 27,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "article-reference": 19,
-        "collection": 2,
-        "hub-history": 3,
-        "ship-guide": 3
-      },
-      "sources": [
-        {
-          "sourcePath": "british-vs-german-ocean-liners-before-1914.html",
-          "sourceRoute": "/british-vs-german-ocean-liners-before-1914",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "christmas-at-sea.html",
-          "sourceRoute": "/christmas-at-sea",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "coal-fired-vs-oil-fired-ocean-liners.html",
-          "sourceRoute": "/coal-fired-vs-oil-fired-ocean-liners",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "collections/ocean-liners-at-war.html",
-          "sourceRoute": "/collections/ocean-liners-at-war",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "collections/propulsion-machinery-liner-age.html",
-          "sourceRoute": "/collections/propulsion-machinery-liner-age",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "cunard-line.html",
-          "sourceRoute": "/cunard-line",
-          "sourceCategory": "hub-history"
-        },
-        {
-          "sourcePath": "cunard-vs-white-star-different-atlantic-strategies.html",
-          "sourceRoute": "/cunard-vs-white-star-different-atlantic-strategies",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "express-liners-vs-intermediate-liners.html",
-          "sourceRoute": "/express-liners-vs-intermediate-liners",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "first-class-vs-third-class-on-ocean-liners.html",
-          "sourceRoute": "/first-class-vs-third-class-on-ocean-liners",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "history-of-ocean-liners.html",
-          "sourceRoute": "/history-of-ocean-liners",
-          "sourceCategory": "hub-history"
-        },
-        {
-          "sourcePath": "how-mail-contracts-shaped-ocean-liners.html",
-          "sourceRoute": "/how-mail-contracts-shaped-ocean-liners",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "how-ocean-liners-were-coaled-and-fueled.html",
-          "sourceRoute": "/how-ocean-liners-were-coaled-and-fueled",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "institutional.html",
-          "sourceRoute": "/institutional",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "migrant-traffic-vs-tourist-traffic.html",
-          "sourceRoute": "/migrant-traffic-vs-tourist-traffic",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "north-atlantic-vs-south-atlantic-liner-routes.html",
-          "sourceRoute": "/north-atlantic-vs-south-atlantic-liner-routes",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "peacetime-vs-wartime-ocean-liner-roles.html",
-          "sourceRoute": "/peacetime-vs-wartime-ocean-liner-roles",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "prewar-vs-postwar-ocean-liner-travel.html",
-          "sourceRoute": "/prewar-vs-postwar-ocean-liner-travel",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "ships/ocean-liner-evolution-map.html",
-          "sourceRoute": "/ships/ocean-liner-evolution-map",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "ships/ocean-liner-speed-record-table.html",
-          "sourceRoute": "/ships/ocean-liner-speed-record-table",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "ships/timeline-1900-1960.html",
-          "sourceRoute": "/ships/timeline-1900-1960",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "speed-vs-comfort-what-ocean-liner-companies-optimized-for.html",
-          "sourceRoute": "/speed-vs-comfort-what-ocean-liner-companies-optimized-for",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "state-supported-vs-privately-financed-flagships.html",
-          "sourceRoute": "/state-supported-vs-privately-financed-flagships",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "steam-turbine-vs-diesel-motor-liners.html",
-          "sourceRoute": "/steam-turbine-vs-diesel-motor-liners",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "titanic.html",
-          "sourceRoute": "/titanic",
-          "sourceCategory": "hub-history"
-        },
-        {
-          "sourcePath": "who-worked-in-ocean-liner-engine-rooms.html",
-          "sourceRoute": "/who-worked-in-ocean-liner-engine-rooms",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "why-rms-lusitania-matters.html",
-          "sourceRoute": "/why-rms-lusitania-matters",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "why-rms-mauretania-matters.html",
-          "sourceRoute": "/why-rms-mauretania-matters",
-          "sourceCategory": "article-reference"
-        }
-      ]
-    },
-    {
-      "name": "RMS Queen Mary",
-      "slug": "rms-queen-mary",
-      "url": "/ships/rms-queen-mary",
-      "inboundTotal": 28,
-      "editorialInbound": 27,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "article-reference": 17,
-        "collection": 4,
-        "hub-history": 2,
-        "ship-guide": 4
-      },
-      "sources": [
-        {
-          "sourcePath": "250-years-across-the-atlantic.html",
-          "sourceRoute": "/250-years-across-the-atlantic",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "christmas-at-sea.html",
-          "sourceRoute": "/christmas-at-sea",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "coal-fired-vs-oil-fired-ocean-liners.html",
-          "sourceRoute": "/coal-fired-vs-oil-fired-ocean-liners",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "collections/dining-rooms-lounges-and-ritual-at-sea.html",
-          "sourceRoute": "/collections/dining-rooms-lounges-and-ritual-at-sea",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "collections/floating-palaces-interior-innovation.html",
-          "sourceRoute": "/collections/floating-palaces-interior-innovation",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "collections/ocean-liners-at-war.html",
-          "sourceRoute": "/collections/ocean-liners-at-war",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "collections/queen-mary-at-war.html",
-          "sourceRoute": "/collections/queen-mary-at-war",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "cunard-line.html",
-          "sourceRoute": "/cunard-line",
-          "sourceCategory": "hub-history"
-        },
-        {
-          "sourcePath": "cunard-postwar-fleet-strategy.html",
-          "sourceRoute": "/cunard-postwar-fleet-strategy",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "french-vs-british-flagships-between-the-wars.html",
-          "sourceRoute": "/french-vs-british-flagships-between-the-wars",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "history-of-ocean-liners.html",
-          "sourceRoute": "/history-of-ocean-liners",
-          "sourceCategory": "hub-history"
-        },
-        {
-          "sourcePath": "how-ocean-liners-helped-shape-the-american-century.html",
-          "sourceRoute": "/how-ocean-liners-helped-shape-the-american-century",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "how-ocean-liners-were-coaled-and-fueled.html",
-          "sourceRoute": "/how-ocean-liners-were-coaled-and-fueled",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "how-ocean-liners-were-provisioned.html",
-          "sourceRoute": "/how-ocean-liners-were-provisioned",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "peacetime-vs-wartime-ocean-liner-roles.html",
-          "sourceRoute": "/peacetime-vs-wartime-ocean-liner-roles",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "queen-mary-public-rooms.html",
-          "sourceRoute": "/queen-mary-public-rooms",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "rms-queen-mary.html",
-          "sourceRoute": "/rms-queen-mary",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "ships/ocean-liner-evolution-map.html",
-          "sourceRoute": "/ships/ocean-liner-evolution-map",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "ships/ocean-liner-speed-record-table.html",
-          "sourceRoute": "/ships/ocean-liner-speed-record-table",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "ships/rms-queen-mary-timeline.html",
-          "sourceRoute": "/ships/rms-queen-mary-timeline",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "ships/timeline-1900-1960.html",
-          "sourceRoute": "/ships/timeline-1900-1960",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "state-supported-vs-privately-financed-flagships.html",
-          "sourceRoute": "/state-supported-vs-privately-financed-flagships",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "steam-turbine-vs-diesel-motor-liners.html",
-          "sourceRoute": "/steam-turbine-vs-diesel-motor-liners",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "what-did-an-ocean-liner-purser-do.html",
-          "sourceRoute": "/what-did-an-ocean-liner-purser-do",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "what-did-ocean-liner-stewards-do.html",
-          "sourceRoute": "/what-did-ocean-liner-stewards-do",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "why-did-ocean-liners-carry-musicians.html",
-          "sourceRoute": "/why-did-ocean-liners-carry-musicians",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "why-is-queen-mary-in-long-beach.html",
-          "sourceRoute": "/why-is-queen-mary-in-long-beach",
-          "sourceCategory": "article-reference"
-        }
-      ]
-    },
-    {
-      "name": "RMS Titanic",
-      "slug": "rms-titanic",
-      "url": "/ships/rms-titanic",
-      "inboundTotal": 28,
-      "editorialInbound": 27,
-      "baselineInbound": 1,
-      "discoverySurfaceInbound": 0,
-      "byCategory": {
-        "article-reference": 12,
-        "collection": 6,
-        "hub-history": 5,
-        "ship-guide": 4
-      },
-      "sources": [
-        {
-          "sourcePath": "250-years-across-the-atlantic.html",
-          "sourceRoute": "/250-years-across-the-atlantic",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "authentic-titanic-postcards.html",
-          "sourceRoute": "/authentic-titanic-postcards",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "collections/from-olympic-to-titanic-design-revisions-between-sisters.html",
-          "sourceRoute": "/collections/from-olympic-to-titanic-design-revisions-between-sisters",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "collections/lost-liners-and-interrupted-careers.html",
-          "sourceRoute": "/collections/lost-liners-and-interrupted-careers",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "collections/olympic-class-liners.html",
-          "sourceRoute": "/collections/olympic-class-liners",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "collections/safety-regulation-changing-ocean-liner.html",
-          "sourceRoute": "/collections/safety-regulation-changing-ocean-liner",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "collections/the-superliner-race.html",
-          "sourceRoute": "/collections/the-superliner-race",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "collections/titanic-artifacts-what-survives-and-what-doesnt.html",
-          "sourceRoute": "/collections/titanic-artifacts-what-survives-and-what-doesnt",
-          "sourceCategory": "collection"
-        },
-        {
-          "sourcePath": "first-class-vs-third-class-on-ocean-liners.html",
-          "sourceRoute": "/first-class-vs-third-class-on-ocean-liners",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "harland-wolff-builder-proof-of-concept.html",
-          "sourceRoute": "/harland-wolff-builder-proof-of-concept",
-          "sourceCategory": "hub-history"
-        },
-        {
-          "sourcePath": "history-of-ocean-liners.html",
-          "sourceRoute": "/history-of-ocean-liners",
-          "sourceCategory": "hub-history"
-        },
-        {
-          "sourcePath": "how-ocean-liners-helped-shape-the-american-century.html",
-          "sourceRoute": "/how-ocean-liners-helped-shape-the-american-century",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "how-ocean-liners-were-provisioned.html",
-          "sourceRoute": "/how-ocean-liners-were-provisioned",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "olympic-class-vs-imperator-class.html",
-          "sourceRoute": "/olympic-class-vs-imperator-class",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "olympic-titanic-britannic-design-evolution.html",
-          "sourceRoute": "/olympic-titanic-britannic-design-evolution",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "ships/ocean-liner-evolution-map.html",
-          "sourceRoute": "/ships/ocean-liner-evolution-map",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "ships/rms-oceanic-1899.html",
-          "sourceRoute": "/ships/rms-oceanic-1899",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "ships/timeline-1900-1960.html",
-          "sourceRoute": "/ships/timeline-1900-1960",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "ships/titanic-southampton-to-rescue-timeline.html",
-          "sourceRoute": "/ships/titanic-southampton-to-rescue-timeline",
-          "sourceCategory": "ship-guide"
-        },
-        {
-          "sourcePath": "standardized-sister-ships-vs-revised-sisters.html",
-          "sourceRoute": "/standardized-sister-ships-vs-revised-sisters",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "titanic-before-the-tragedy.html",
-          "sourceRoute": "/titanic-before-the-tragedy",
-          "sourceCategory": "hub-history"
-        },
-        {
-          "sourcePath": "titanic.html",
-          "sourceRoute": "/titanic",
-          "sourceCategory": "hub-history"
-        },
-        {
-          "sourcePath": "what-did-ocean-liner-stewards-do.html",
-          "sourceRoute": "/what-did-ocean-liner-stewards-do",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "what-did-the-ships-surgeon-do-on-an-ocean-liner.html",
-          "sourceRoute": "/what-did-the-ships-surgeon-do-on-an-ocean-liner",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "what-did-wireless-operators-do-on-ocean-liners.html",
-          "sourceRoute": "/what-did-wireless-operators-do-on-ocean-liners",
-          "sourceCategory": "article-reference"
-        },
-        {
-          "sourcePath": "white-star-line.html",
-          "sourceRoute": "/white-star-line",
-          "sourceCategory": "hub-history"
-        },
-        {
-          "sourcePath": "why-did-ocean-liners-carry-musicians.html",
-          "sourceRoute": "/why-did-ocean-liners-carry-musicians",
-          "sourceCategory": "article-reference"
-        }
-      ]
-    },
-    {
       "name": "SS United States",
       "slug": "ss-us",
       "url": "/ships/ss-us",
@@ -12558,6 +12107,477 @@
         {
           "sourcePath": "why-ss-leviathan-matters.html",
           "sourceRoute": "/why-ss-leviathan-matters",
+          "sourceCategory": "article-reference"
+        }
+      ]
+    },
+    {
+      "name": "RMS Mauretania",
+      "slug": "rms-mauretania",
+      "url": "/ships/rms-mauretania",
+      "inboundTotal": 29,
+      "editorialInbound": 28,
+      "baselineInbound": 1,
+      "discoverySurfaceInbound": 0,
+      "byCategory": {
+        "article-reference": 20,
+        "collection": 2,
+        "hub-history": 3,
+        "ship-guide": 3
+      },
+      "sources": [
+        {
+          "sourcePath": "british-vs-german-ocean-liners-before-1914.html",
+          "sourceRoute": "/british-vs-german-ocean-liners-before-1914",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "christmas-at-sea.html",
+          "sourceRoute": "/christmas-at-sea",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "coal-fired-vs-oil-fired-ocean-liners.html",
+          "sourceRoute": "/coal-fired-vs-oil-fired-ocean-liners",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "collections/ocean-liners-at-war.html",
+          "sourceRoute": "/collections/ocean-liners-at-war",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "collections/propulsion-machinery-liner-age.html",
+          "sourceRoute": "/collections/propulsion-machinery-liner-age",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "cunard-line.html",
+          "sourceRoute": "/cunard-line",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "cunard-vs-white-star-different-atlantic-strategies.html",
+          "sourceRoute": "/cunard-vs-white-star-different-atlantic-strategies",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "express-liners-vs-intermediate-liners.html",
+          "sourceRoute": "/express-liners-vs-intermediate-liners",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "first-class-vs-third-class-on-ocean-liners.html",
+          "sourceRoute": "/first-class-vs-third-class-on-ocean-liners",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "history-of-ocean-liners.html",
+          "sourceRoute": "/history-of-ocean-liners",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "how-mail-contracts-shaped-ocean-liners.html",
+          "sourceRoute": "/how-mail-contracts-shaped-ocean-liners",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "how-ocean-liners-were-coaled-and-fueled.html",
+          "sourceRoute": "/how-ocean-liners-were-coaled-and-fueled",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "institutional.html",
+          "sourceRoute": "/institutional",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "migrant-traffic-vs-tourist-traffic.html",
+          "sourceRoute": "/migrant-traffic-vs-tourist-traffic",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "north-atlantic-vs-south-atlantic-liner-routes.html",
+          "sourceRoute": "/north-atlantic-vs-south-atlantic-liner-routes",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "peacetime-vs-wartime-ocean-liner-roles.html",
+          "sourceRoute": "/peacetime-vs-wartime-ocean-liner-roles",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "prewar-vs-postwar-ocean-liner-travel.html",
+          "sourceRoute": "/prewar-vs-postwar-ocean-liner-travel",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "ships/ocean-liner-evolution-map.html",
+          "sourceRoute": "/ships/ocean-liner-evolution-map",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "ships/ocean-liner-speed-record-table.html",
+          "sourceRoute": "/ships/ocean-liner-speed-record-table",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "ships/timeline-1900-1960.html",
+          "sourceRoute": "/ships/timeline-1900-1960",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "speed-vs-comfort-what-ocean-liner-companies-optimized-for.html",
+          "sourceRoute": "/speed-vs-comfort-what-ocean-liner-companies-optimized-for",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "state-supported-vs-privately-financed-flagships.html",
+          "sourceRoute": "/state-supported-vs-privately-financed-flagships",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "steam-turbine-vs-diesel-motor-liners.html",
+          "sourceRoute": "/steam-turbine-vs-diesel-motor-liners",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "titanic.html",
+          "sourceRoute": "/titanic",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "who-worked-in-ocean-liner-engine-rooms.html",
+          "sourceRoute": "/who-worked-in-ocean-liner-engine-rooms",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "why-rms-lusitania-matters.html",
+          "sourceRoute": "/why-rms-lusitania-matters",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "why-rms-mauretania-matters.html",
+          "sourceRoute": "/why-rms-mauretania-matters",
+          "sourceCategory": "article-reference"
+        }
+      ]
+    },
+    {
+      "name": "RMS Queen Mary",
+      "slug": "rms-queen-mary",
+      "url": "/ships/rms-queen-mary",
+      "inboundTotal": 29,
+      "editorialInbound": 28,
+      "baselineInbound": 1,
+      "discoverySurfaceInbound": 0,
+      "byCategory": {
+        "article-reference": 18,
+        "collection": 4,
+        "hub-history": 2,
+        "ship-guide": 4
+      },
+      "sources": [
+        {
+          "sourcePath": "250-years-across-the-atlantic.html",
+          "sourceRoute": "/250-years-across-the-atlantic",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "christmas-at-sea.html",
+          "sourceRoute": "/christmas-at-sea",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "coal-fired-vs-oil-fired-ocean-liners.html",
+          "sourceRoute": "/coal-fired-vs-oil-fired-ocean-liners",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "collections/dining-rooms-lounges-and-ritual-at-sea.html",
+          "sourceRoute": "/collections/dining-rooms-lounges-and-ritual-at-sea",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "collections/floating-palaces-interior-innovation.html",
+          "sourceRoute": "/collections/floating-palaces-interior-innovation",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "collections/ocean-liners-at-war.html",
+          "sourceRoute": "/collections/ocean-liners-at-war",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "collections/queen-mary-at-war.html",
+          "sourceRoute": "/collections/queen-mary-at-war",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "cunard-line.html",
+          "sourceRoute": "/cunard-line",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "cunard-postwar-fleet-strategy.html",
+          "sourceRoute": "/cunard-postwar-fleet-strategy",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "french-vs-british-flagships-between-the-wars.html",
+          "sourceRoute": "/french-vs-british-flagships-between-the-wars",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "history-of-ocean-liners.html",
+          "sourceRoute": "/history-of-ocean-liners",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "how-ocean-liners-helped-shape-the-american-century.html",
+          "sourceRoute": "/how-ocean-liners-helped-shape-the-american-century",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "how-ocean-liners-were-coaled-and-fueled.html",
+          "sourceRoute": "/how-ocean-liners-were-coaled-and-fueled",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "how-ocean-liners-were-provisioned.html",
+          "sourceRoute": "/how-ocean-liners-were-provisioned",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "peacetime-vs-wartime-ocean-liner-roles.html",
+          "sourceRoute": "/peacetime-vs-wartime-ocean-liner-roles",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "queen-mary-public-rooms.html",
+          "sourceRoute": "/queen-mary-public-rooms",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "rms-queen-mary.html",
+          "sourceRoute": "/rms-queen-mary",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "ships/ocean-liner-evolution-map.html",
+          "sourceRoute": "/ships/ocean-liner-evolution-map",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "ships/ocean-liner-speed-record-table.html",
+          "sourceRoute": "/ships/ocean-liner-speed-record-table",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "ships/rms-queen-mary-timeline.html",
+          "sourceRoute": "/ships/rms-queen-mary-timeline",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "ships/timeline-1900-1960.html",
+          "sourceRoute": "/ships/timeline-1900-1960",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "state-supported-vs-privately-financed-flagships.html",
+          "sourceRoute": "/state-supported-vs-privately-financed-flagships",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "steam-turbine-vs-diesel-motor-liners.html",
+          "sourceRoute": "/steam-turbine-vs-diesel-motor-liners",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "what-did-an-ocean-liner-purser-do.html",
+          "sourceRoute": "/what-did-an-ocean-liner-purser-do",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "what-did-ocean-liner-stewards-do.html",
+          "sourceRoute": "/what-did-ocean-liner-stewards-do",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "why-did-ocean-liners-carry-musicians.html",
+          "sourceRoute": "/why-did-ocean-liners-carry-musicians",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "why-is-queen-mary-in-long-beach.html",
+          "sourceRoute": "/why-is-queen-mary-in-long-beach",
+          "sourceCategory": "article-reference"
+        }
+      ]
+    },
+    {
+      "name": "RMS Titanic",
+      "slug": "rms-titanic",
+      "url": "/ships/rms-titanic",
+      "inboundTotal": 29,
+      "editorialInbound": 28,
+      "baselineInbound": 1,
+      "discoverySurfaceInbound": 0,
+      "byCategory": {
+        "article-reference": 13,
+        "collection": 6,
+        "hub-history": 5,
+        "ship-guide": 4
+      },
+      "sources": [
+        {
+          "sourcePath": "250-years-across-the-atlantic.html",
+          "sourceRoute": "/250-years-across-the-atlantic",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "authentic-titanic-postcards.html",
+          "sourceRoute": "/authentic-titanic-postcards",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "collections/from-olympic-to-titanic-design-revisions-between-sisters.html",
+          "sourceRoute": "/collections/from-olympic-to-titanic-design-revisions-between-sisters",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "collections/lost-liners-and-interrupted-careers.html",
+          "sourceRoute": "/collections/lost-liners-and-interrupted-careers",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "collections/olympic-class-liners.html",
+          "sourceRoute": "/collections/olympic-class-liners",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "collections/safety-regulation-changing-ocean-liner.html",
+          "sourceRoute": "/collections/safety-regulation-changing-ocean-liner",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "collections/the-superliner-race.html",
+          "sourceRoute": "/collections/the-superliner-race",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "collections/titanic-artifacts-what-survives-and-what-doesnt.html",
+          "sourceRoute": "/collections/titanic-artifacts-what-survives-and-what-doesnt",
+          "sourceCategory": "collection"
+        },
+        {
+          "sourcePath": "first-class-vs-third-class-on-ocean-liners.html",
+          "sourceRoute": "/first-class-vs-third-class-on-ocean-liners",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "harland-wolff-builder-proof-of-concept.html",
+          "sourceRoute": "/harland-wolff-builder-proof-of-concept",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "history-of-ocean-liners.html",
+          "sourceRoute": "/history-of-ocean-liners",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "how-ocean-liners-helped-shape-the-american-century.html",
+          "sourceRoute": "/how-ocean-liners-helped-shape-the-american-century",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "how-ocean-liners-were-provisioned.html",
+          "sourceRoute": "/how-ocean-liners-were-provisioned",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "olympic-class-vs-imperator-class.html",
+          "sourceRoute": "/olympic-class-vs-imperator-class",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "olympic-titanic-britannic-design-evolution.html",
+          "sourceRoute": "/olympic-titanic-britannic-design-evolution",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "ships/ocean-liner-evolution-map.html",
+          "sourceRoute": "/ships/ocean-liner-evolution-map",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "ships/rms-oceanic-1899.html",
+          "sourceRoute": "/ships/rms-oceanic-1899",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "ships/timeline-1900-1960.html",
+          "sourceRoute": "/ships/timeline-1900-1960",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "ships/titanic-southampton-to-rescue-timeline.html",
+          "sourceRoute": "/ships/titanic-southampton-to-rescue-timeline",
+          "sourceCategory": "ship-guide"
+        },
+        {
+          "sourcePath": "standardized-sister-ships-vs-revised-sisters.html",
+          "sourceRoute": "/standardized-sister-ships-vs-revised-sisters",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "titanic-before-the-tragedy.html",
+          "sourceRoute": "/titanic-before-the-tragedy",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "titanic.html",
+          "sourceRoute": "/titanic",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "what-did-ocean-liner-stewards-do.html",
+          "sourceRoute": "/what-did-ocean-liner-stewards-do",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "what-did-the-ships-surgeon-do-on-an-ocean-liner.html",
+          "sourceRoute": "/what-did-the-ships-surgeon-do-on-an-ocean-liner",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "what-did-wireless-operators-do-on-ocean-liners.html",
+          "sourceRoute": "/what-did-wireless-operators-do-on-ocean-liners",
+          "sourceCategory": "article-reference"
+        },
+        {
+          "sourcePath": "white-star-line.html",
+          "sourceRoute": "/white-star-line",
+          "sourceCategory": "hub-history"
+        },
+        {
+          "sourcePath": "why-did-ocean-liners-carry-musicians.html",
+          "sourceRoute": "/why-did-ocean-liners-carry-musicians",
           "sourceCategory": "article-reference"
         }
       ]
