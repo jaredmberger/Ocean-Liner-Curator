@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T09:29:18.579Z",
+  "generatedAt": "2027-01-01T23:31:38.753Z",
   "methodology": {
     "purpose": "Measure structural discoverability of indexable Ocean Liner Curator pages beyond ship-guide-only linkage intelligence.",
     "priorityCategories": [
@@ -30,8 +30,8 @@
       "pages": 204,
       "searchEligible": 203,
       "sitemapListed": 101,
-      "editorialInbound": 1643,
-      "averageEditorialInbound": 8.05
+      "editorialInbound": 1644,
+      "averageEditorialInbound": 8.06
     },
     "bridge-page": {
       "pages": 11,
@@ -72,7 +72,7 @@
       "pages": 372,
       "searchEligible": 372,
       "sitemapListed": 370,
-      "editorialInbound": 910,
+      "editorialInbound": 911,
       "averageEditorialInbound": 2.45
     }
   },
@@ -10332,11 +10332,20 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 2,
-      "editorialInbound": 0,
+      "inboundTotal": 3,
+      "editorialInbound": 1,
       "baselineInbound": 2,
-      "byCategory": {},
-      "sources": []
+      "byCategory": {
+        "ship-guide": 1
+      },
+      "sources": [
+        {
+          "sourcePath": "ships/rms-lusitania.html",
+          "sourceRoute": "/ships/rms-lusitania",
+          "sourceCategory": "ship-guide",
+          "sourceBaseline": false
+        }
+      ]
     },
     {
       "path": "collectors-notebook/the-curators-collection.html",
@@ -24186,13 +24195,13 @@
       "searchEligible": true,
       "sitemapListed": true,
       "canonicalDiffersFromPhysical": false,
-      "inboundTotal": 11,
-      "editorialInbound": 10,
+      "inboundTotal": 12,
+      "editorialInbound": 11,
       "baselineInbound": 1,
       "byCategory": {
         "collection": 1,
         "hub": 2,
-        "article-reference": 5,
+        "article-reference": 6,
         "ship-guide": 1,
         "bridge-page": 1
       },
@@ -24237,6 +24246,12 @@
           "sourcePath": "ships/timeline-1900-1960.html",
           "sourceRoute": "/ships/timeline-1900-1960",
           "sourceCategory": "ship-guide",
+          "sourceBaseline": false
+        },
+        {
+          "sourcePath": "the-atlantic-in-winter.html",
+          "sourceRoute": "/the-atlantic-in-winter",
+          "sourceCategory": "article-reference",
           "sourceBaseline": false
         },
         {
